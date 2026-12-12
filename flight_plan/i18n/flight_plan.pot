@@ -1,0 +1,471 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* flight_plan
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-12 13:28+0000\n"
+"PO-Revision-Date: 2026-12-12 13:28+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: flight_plan
+#: model:ir.model.fields,field_description:flight_plan.field_flight_plan__message_needaction
+msgid "Action Needed"
+msgstr ""
+
+#. module: flight_plan
+#: model:ir.model.fields,field_description:flight_plan.field_flight_plan__activity_ids
+msgid "Activities"
+msgstr ""
+
+#. module: flight_plan
+#: model:ir.model.fields,field_description:flight_plan.field_flight_plan__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr ""
+
+#. module: flight_plan
+#: model:ir.model.fields,field_description:flight_plan.field_flight_plan__activity_state
+msgid "Activity State"
+msgstr ""
+
+#. module: flight_plan
+#: model:ir.model.fields,field_description:flight_plan.field_flight_plan__activity_type_icon
+msgid "Activity Type Icon"
+msgstr ""
+
+#. module: flight_plan
+#: model:ir.model.fields,field_description:flight_plan.field_flight_plan_aerodrome__aerodrome_id
+#: model_terms:ir.ui.view,arch_db:flight_plan.view_flight_plan_aerodrome_search
+msgid "Aerodrome"
+msgstr ""
+
+#. module: flight_plan
+#: model:ir.model.fields,field_description:flight_plan.field_flight_plan__aerodrome_ids
+#: model_terms:ir.ui.view,arch_db:flight_plan.view_flight_plan_form
+msgid "Aerodromes"
+msgstr ""
+
+#. module: flight_plan
+#: model:ir.model.fields.selection,name:flight_plan.selection__flight_plan_route__route_type__alternate
+msgid "Alternate"
+msgstr ""
+
+#. module: flight_plan
+#: model:ir.model.fields,field_description:flight_plan.field_flight_plan__alternate_route_ids
+#: model_terms:ir.ui.view,arch_db:flight_plan.view_flight_plan_form
+#: model_terms:ir.ui.view,arch_db:flight_plan.view_flight_plan_route_search
+msgid "Alternate Routes"
+msgstr ""
+
+#. module: flight_plan
+#: model:ir.model.fields.selection,name:flight_plan.selection__flight_plan_aerodrome__function__arrival
+#: model_terms:ir.ui.view,arch_db:flight_plan.view_flight_plan_aerodrome_search
+msgid "Arrival"
+msgstr ""
+
+#. module: flight_plan
+#: model:ir.model.fields.selection,name:flight_plan.selection__flight_plan_aerodrome__function__arrival_alternate
+#: model_terms:ir.ui.view,arch_db:flight_plan.view_flight_plan_aerodrome_search
+msgid "Arrival Alternate"
+msgstr ""
+
+#. module: flight_plan
+#: model:ir.model.fields,field_description:flight_plan.field_flight_plan__message_attachment_count
+msgid "Attachment Count"
+msgstr ""
+
+#. module: flight_plan
+#: model_terms:ir.ui.view,arch_db:flight_plan.view_flight_route_waypoint_form
+msgid "Coordinates"
+msgstr ""
+
+#. module: flight_plan
+#: model_terms:ir.ui.view,arch_db:flight_plan.view_flight_route_waypoint_search
+msgid "Country"
+msgstr ""
+
+#. module: flight_plan
+#: model:ir.model.fields,field_description:flight_plan.field_flight_plan__create_uid
+#: model:ir.model.fields,field_description:flight_plan.field_flight_plan_aerodrome__create_uid
+#: model:ir.model.fields,field_description:flight_plan.field_flight_plan_route__create_uid
+#: model:ir.model.fields,field_description:flight_plan.field_flight_route_waypoint__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: flight_plan
+#: model:ir.model.fields,field_description:flight_plan.field_flight_plan__create_date
+#: model:ir.model.fields,field_description:flight_plan.field_flight_plan_aerodrome__create_date
+#: model:ir.model.fields,field_description:flight_plan.field_flight_plan_route__create_date
+#: model:ir.model.fields,field_description:flight_plan.field_flight_route_waypoint__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: flight_plan
+#: model:ir.model.fields.selection,name:flight_plan.selection__flight_plan_aerodrome__function__departure
+#: model_terms:ir.ui.view,arch_db:flight_plan.view_flight_plan_aerodrome_search
+msgid "Departure"
+msgstr ""
+
+#. module: flight_plan
+#: model:ir.model.fields.selection,name:flight_plan.selection__flight_plan_aerodrome__function__departure_alternate
+#: model_terms:ir.ui.view,arch_db:flight_plan.view_flight_plan_aerodrome_search
+msgid "Departure Alternate"
+msgstr ""
+
+#. module: flight_plan
+#: model:ir.model.fields,field_description:flight_plan.field_flight_route_waypoint__description
+msgid "Description"
+msgstr ""
+
+#. module: flight_plan
+#: model:ir.model.fields,field_description:flight_plan.field_flight_plan__display_name
+#: model:ir.model.fields,field_description:flight_plan.field_flight_plan_aerodrome__display_name
+#: model:ir.model.fields,field_description:flight_plan.field_flight_plan_route__display_name
+#: model:ir.model.fields,field_description:flight_plan.field_flight_route_waypoint__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: flight_plan
+#: model:ir.model.fields,field_description:flight_plan.field_flight_plan_route__fms_name
+msgid "FMS Name"
+msgstr ""
+
+#. module: flight_plan
+#: model:ir.model.fields,field_description:flight_plan.field_flight_plan__flight_id
+#: model:ir.model.fields.selection,name:flight_plan.selection__flight_plan_route__route_type__flight
+#: model_terms:ir.ui.view,arch_db:flight_plan.view_flight_plan_search
+msgid "Flight"
+msgstr ""
+
+#. module: flight_plan
+#: model:ir.model,name:flight_plan.model_flight_plan
+#: model_terms:ir.ui.view,arch_db:flight_plan.view_flight_plan_aerodrome_search
+#: model_terms:ir.ui.view,arch_db:flight_plan.view_flight_plan_route_search
+msgid "Flight Plan"
+msgstr ""
+
+#. module: flight_plan
+#: model:ir.model,name:flight_plan.model_flight_plan_aerodrome
+msgid "Flight Plan Aerodrome"
+msgstr ""
+
+#. module: flight_plan
+#: model:ir.actions.act_window,name:flight_plan.action_flight_plan_aerodrome_list
+msgid "Flight Plan Aerodromes"
+msgstr ""
+
+#. module: flight_plan
+#: model:ir.model.fields,field_description:flight_plan.field_flight_plan__flight_plan_header
+#: model_terms:ir.ui.view,arch_db:flight_plan.view_flight_plan_form
+msgid "Flight Plan Header"
+msgstr ""
+
+#. module: flight_plan
+#: model:ir.model,name:flight_plan.model_flight_plan_route
+msgid "Flight Plan Route"
+msgstr ""
+
+#. module: flight_plan
+#: model:ir.actions.act_window,name:flight_plan.action_flight_plan_list
+#: model:ir.ui.menu,name:flight_plan.menu_flight_plan
+msgid "Flight Plans"
+msgstr ""
+
+#. module: flight_plan
+#: model:ir.model,name:flight_plan.model_flight_route_waypoint
+msgid "Flight Route Waypoint"
+msgstr ""
+
+#. module: flight_plan
+#: model:ir.actions.act_window,name:flight_plan.action_flight_route_waypoint_list
+msgid "Flight Route Waypoints"
+msgstr ""
+
+#. module: flight_plan
+#: model:ir.actions.act_window,name:flight_plan.action_flight_plan_route_list
+#: model:ir.ui.menu,name:flight_plan.menu_flight_route
+#: model_terms:ir.ui.view,arch_db:flight_plan.view_flight_plan_route_search
+msgid "Flight Routes"
+msgstr ""
+
+#. module: flight_plan
+#: model:ir.model.fields,field_description:flight_plan.field_flight_plan__message_follower_ids
+msgid "Followers"
+msgstr ""
+
+#. module: flight_plan
+#: model:ir.model.fields,field_description:flight_plan.field_flight_plan__message_partner_ids
+msgid "Followers (Partners)"
+msgstr ""
+
+#. module: flight_plan
+#: model:ir.model.fields,help:flight_plan.field_flight_plan__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr ""
+
+#. module: flight_plan
+#: model:ir.model.fields,field_description:flight_plan.field_flight_plan__fuel_header
+#: model_terms:ir.ui.view,arch_db:flight_plan.view_flight_plan_form
+msgid "Fuel Header"
+msgstr ""
+
+#. module: flight_plan
+#: model:ir.model.fields,field_description:flight_plan.field_flight_plan_aerodrome__function
+#: model_terms:ir.ui.view,arch_db:flight_plan.view_flight_plan_aerodrome_search
+msgid "Function"
+msgstr ""
+
+#. module: flight_plan
+#: model_terms:ir.ui.view,arch_db:flight_plan.view_flight_plan_aerodrome_search
+#: model_terms:ir.ui.view,arch_db:flight_plan.view_flight_plan_route_search
+#: model_terms:ir.ui.view,arch_db:flight_plan.view_flight_plan_search
+#: model_terms:ir.ui.view,arch_db:flight_plan.view_flight_route_waypoint_search
+msgid "Group By"
+msgstr ""
+
+#. module: flight_plan
+#: model:ir.model.fields,field_description:flight_plan.field_flight_plan__has_message
+msgid "Has Message"
+msgstr ""
+
+#. module: flight_plan
+#: model:ir.model.fields,field_description:flight_plan.field_flight_route_waypoint__icao_country_code
+msgid "ICAO Country Code"
+msgstr ""
+
+#. module: flight_plan
+#: model:ir.model.fields,field_description:flight_plan.field_flight_plan__id
+#: model:ir.model.fields,field_description:flight_plan.field_flight_plan_aerodrome__id
+#: model:ir.model.fields,field_description:flight_plan.field_flight_plan_route__id
+#: model:ir.model.fields,field_description:flight_plan.field_flight_route_waypoint__id
+msgid "ID"
+msgstr ""
+
+#. module: flight_plan
+#: model:ir.model.fields,field_description:flight_plan.field_flight_plan__activity_exception_icon
+msgid "Icon"
+msgstr ""
+
+#. module: flight_plan
+#: model:ir.model.fields,help:flight_plan.field_flight_plan__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr ""
+
+#. module: flight_plan
+#: model:ir.model.fields,help:flight_plan.field_flight_plan__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr ""
+
+#. module: flight_plan
+#: model:ir.model.fields,help:flight_plan.field_flight_plan__message_has_error
+msgid "If checked, some messages have a delivery error."
+msgstr ""
+
+#. module: flight_plan
+#: model:ir.model.fields,field_description:flight_plan.field_flight_plan__message_is_follower
+msgid "Is Follower"
+msgstr ""
+
+#. module: flight_plan
+#: model:ir.model.fields,field_description:flight_plan.field_flight_plan__write_uid
+#: model:ir.model.fields,field_description:flight_plan.field_flight_plan_aerodrome__write_uid
+#: model:ir.model.fields,field_description:flight_plan.field_flight_plan_route__write_uid
+#: model:ir.model.fields,field_description:flight_plan.field_flight_route_waypoint__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: flight_plan
+#: model:ir.model.fields,field_description:flight_plan.field_flight_plan__write_date
+#: model:ir.model.fields,field_description:flight_plan.field_flight_plan_aerodrome__write_date
+#: model:ir.model.fields,field_description:flight_plan.field_flight_plan_route__write_date
+#: model:ir.model.fields,field_description:flight_plan.field_flight_route_waypoint__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: flight_plan
+#: model:ir.model.fields,field_description:flight_plan.field_flight_route_waypoint__latitude
+msgid "Latitude"
+msgstr ""
+
+#. module: flight_plan
+#: model:ir.model.fields,field_description:flight_plan.field_flight_route_waypoint__longitude
+msgid "Longitude"
+msgstr ""
+
+#. module: flight_plan
+#: model_terms:ir.ui.view,arch_db:flight_plan.view_flight_plan_tree
+msgid "Main Route"
+msgstr ""
+
+#. module: flight_plan
+#: model:ir.model.fields,field_description:flight_plan.field_flight_plan__main_route_waypoint_ids
+#: model_terms:ir.ui.view,arch_db:flight_plan.view_flight_plan_form
+msgid "Main Route Waypoints"
+msgstr ""
+
+#. module: flight_plan
+#: model:ir.model.fields,field_description:flight_plan.field_flight_plan__message_has_error
+msgid "Message Delivery error"
+msgstr ""
+
+#. module: flight_plan
+#: model:ir.model.fields,field_description:flight_plan.field_flight_plan__message_ids
+msgid "Messages"
+msgstr ""
+
+#. module: flight_plan
+#: model:ir.model.fields,field_description:flight_plan.field_flight_plan__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr ""
+
+#. module: flight_plan
+#: model:ir.model.fields,field_description:flight_plan.field_flight_plan_route__name
+#: model:ir.model.fields,field_description:flight_plan.field_flight_route_waypoint__name
+msgid "Name"
+msgstr ""
+
+#. module: flight_plan
+#: model:ir.model.fields,field_description:flight_plan.field_flight_plan__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr ""
+
+#. module: flight_plan
+#: model:ir.model.fields,field_description:flight_plan.field_flight_plan__activity_summary
+msgid "Next Activity Summary"
+msgstr ""
+
+#. module: flight_plan
+#: model:ir.model.fields,field_description:flight_plan.field_flight_plan__activity_type_id
+msgid "Next Activity Type"
+msgstr ""
+
+#. module: flight_plan
+#: model:ir.model.fields,field_description:flight_plan.field_flight_plan__message_needaction_counter
+msgid "Number of Actions"
+msgstr ""
+
+#. module: flight_plan
+#: model:ir.model.fields,field_description:flight_plan.field_flight_plan__message_has_error_counter
+msgid "Number of errors"
+msgstr ""
+
+#. module: flight_plan
+#: model:ir.model.fields,help:flight_plan.field_flight_plan__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr ""
+
+#. module: flight_plan
+#: model:ir.model.fields,help:flight_plan.field_flight_plan__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr ""
+
+#. module: flight_plan
+#: model:ir.model.fields,field_description:flight_plan.field_flight_plan_aerodrome__plan_id
+#: model:ir.model.fields,field_description:flight_plan.field_flight_plan_route__plan_id
+msgid "Plan"
+msgstr ""
+
+#. module: flight_plan
+#: model:ir.model.fields,field_description:flight_plan.field_flight_plan_aerodrome__planned_runway
+msgid "Planned Runway"
+msgstr ""
+
+#. module: flight_plan
+#: model:ir.model.fields,field_description:flight_plan.field_flight_plan__remarks
+#: model_terms:ir.ui.view,arch_db:flight_plan.view_flight_plan_form
+msgid "Remarks"
+msgstr ""
+
+#. module: flight_plan
+#: model:ir.model.fields,field_description:flight_plan.field_flight_plan__activity_user_id
+msgid "Responsible User"
+msgstr ""
+
+#. module: flight_plan
+#: model:ir.model.fields,field_description:flight_plan.field_flight_plan__route_id
+#: model:ir.model.fields,field_description:flight_plan.field_flight_route_waypoint__route_id
+#: model_terms:ir.ui.view,arch_db:flight_plan.view_flight_plan_form
+#: model_terms:ir.ui.view,arch_db:flight_plan.view_flight_route_waypoint_search
+msgid "Route"
+msgstr ""
+
+#. module: flight_plan
+#: model:ir.model.fields,field_description:flight_plan.field_flight_plan_route__route_type
+#: model_terms:ir.ui.view,arch_db:flight_plan.view_flight_plan_route_search
+msgid "Route Type"
+msgstr ""
+
+#. module: flight_plan
+#: model:ir.model.fields,field_description:flight_plan.field_flight_route_waypoint__sequence
+msgid "Sequence"
+msgstr ""
+
+#. module: flight_plan
+#: model:ir.model.constraint,message:flight_plan.constraint_flight_route_waypoint_unique_sequence_per_route
+msgid "Sequence numbers must be unique within each route."
+msgstr ""
+
+#. module: flight_plan
+#: model:ir.model.fields,help:flight_plan.field_flight_plan__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+
+#. module: flight_plan
+#: model:ir.model.fields,field_description:flight_plan.field_flight_plan_aerodrome__terminal_procedure
+#: model_terms:ir.ui.view,arch_db:flight_plan.view_flight_plan_aerodrome_form
+#: model_terms:ir.ui.view,arch_db:flight_plan.view_flight_plan_form
+msgid "Terminal Procedure"
+msgstr ""
+
+#. module: flight_plan
+#: model:ir.model.fields,field_description:flight_plan.field_flight_plan__timestamp
+msgid "Timestamp"
+msgstr ""
+
+#. module: flight_plan
+#: model:ir.model.fields,help:flight_plan.field_flight_plan__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr ""
+
+#. module: flight_plan
+#: model_terms:ir.ui.view,arch_db:flight_plan.view_flight_plan_search
+msgid "Version"
+msgstr ""
+
+#. module: flight_plan
+#: model:ir.model.fields,field_description:flight_plan.field_flight_plan__version_number
+msgid "Version Number"
+msgstr ""
+
+#. module: flight_plan
+#: model:ir.model.fields,field_description:flight_plan.field_flight_plan_route__waypoint_ids
+#: model_terms:ir.ui.view,arch_db:flight_plan.view_flight_plan_route_form
+msgid "Waypoints"
+msgstr ""
+
+#. module: flight_plan
+#: model:ir.model.fields,field_description:flight_plan.field_flight_plan__website_message_ids
+msgid "Website Messages"
+msgstr ""
+
+#. module: flight_plan
+#: model:ir.model.fields,help:flight_plan.field_flight_plan__website_message_ids
+msgid "Website communication history"
+msgstr ""
+
+#. module: flight_plan
+#: model:ir.model.fields,field_description:flight_plan.field_flight_plan__weight_header
+#: model_terms:ir.ui.view,arch_db:flight_plan.view_flight_plan_form
+msgid "Weight Header"
+msgstr ""

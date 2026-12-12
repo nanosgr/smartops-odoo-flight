@@ -1,0 +1,104 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* flight_portal
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-12 13:28+0000\n"
+"PO-Revision-Date: 2026-12-12 13:28+0000\n"
+"Last-Translator: \n"
+"Language-Team: Spanish (Argentina)\n"
+"Language: es_AR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. module: flight_portal
+#: model_terms:ir.ui.view,arch_db:flight_portal.portal_flight_page
+msgid "<small class=\"text-muted\">Flight Details</small>"
+msgstr "<small class=\"text-muted\">Detalles del vuelo</small>"
+
+#. module: flight_portal
+#: model_terms:ir.ui.view,arch_db:flight_portal.portal_flight_page
+msgid "<strong>Aircraft:</strong>"
+msgstr "<strong>Aeronave:</strong>"
+
+#. module: flight_portal
+#: model_terms:ir.ui.view,arch_db:flight_portal.portal_flight_page
+msgid "<strong>Arrival:</strong>"
+msgstr "<strong>Llegada:</strong>"
+
+#. module: flight_portal
+#: model_terms:ir.ui.view,arch_db:flight_portal.portal_flight_page
+msgid "<strong>Departure:</strong>"
+msgstr "<strong>Salida:</strong>"
+
+#. module: flight_portal
+#: model_terms:ir.ui.view,arch_db:flight_portal.portal_flight_page
+msgid "<strong>Flight Date:</strong>"
+msgstr "<strong>Fecha de vuelo:</strong>"
+
+#. module: flight_portal
+#: model:ir.model.fields,field_description:flight_portal.field_flight_flight__access_warning
+msgid "Access warning"
+msgstr "Advertencia de acceso"
+
+#. module: flight_portal
+#: model_terms:ir.ui.view,arch_db:flight_portal.portal_my_flights
+msgid "Aircraft"
+msgstr "Aeronave"
+
+#. module: flight_portal
+#: model_terms:ir.ui.view,arch_db:flight_portal.portal_my_flights
+msgid "Arrival"
+msgstr "Llegada"
+
+#. module: flight_portal
+#: model:ir.model.fields,help:flight_portal.field_flight_flight__access_url
+msgid "Customer Portal URL"
+msgstr "URL del portal del cliente"
+
+#. module: flight_portal
+#: model_terms:ir.ui.view,arch_db:flight_portal.portal_my_flights
+msgid "Departure"
+msgstr "Salida"
+
+#. module: flight_portal
+#: model:ir.model,name:flight_portal.model_flight_flight
+msgid "Flight"
+msgstr "Vuelo"
+
+#. module: flight_portal
+#: model_terms:ir.ui.view,arch_db:flight_portal.portal_my_flights
+msgid "Flight Date"
+msgstr "Fecha de vuelo"
+
+#. module: flight_portal
+#: model_terms:ir.ui.view,arch_db:flight_portal.portal_breadcrumbs
+#: model_terms:ir.ui.view,arch_db:flight_portal.portal_my_flights
+#: model_terms:ir.ui.view,arch_db:flight_portal.portal_my_home_flight
+msgid "Flights"
+msgstr "Vuelos"
+
+#. module: flight_portal
+#: model:ir.model.fields,field_description:flight_portal.field_flight_flight__access_url
+msgid "Portal Access URL"
+msgstr "URL de acceso al portal"
+
+#. module: flight_portal
+#: model:ir.model.fields,field_description:flight_portal.field_flight_flight__access_token
+msgid "Security Token"
+msgstr "Token de seguridad"
+
+#. module: flight_portal
+#: model:ir.actions.server,name:flight_portal.model_flight_action_share
+msgid "Share"
+msgstr "Compartir"
+
+#. module: flight_portal
+#: model_terms:ir.ui.view,arch_db:flight_portal.portal_my_flights
+msgid "There are no flights."
+msgstr "No hay vuelos."

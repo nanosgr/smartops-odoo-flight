@@ -1,0 +1,453 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* flight_event
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-12 13:28+0000\n"
+"PO-Revision-Date: 2026-12-12 13:28+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: flight_event
+#: model:ir.model.constraint,message:flight_event.constraint_flight_phase_duration_unique_flight_phase_time_kind
+msgid "A flight can only have one duration entry per phase and time kind."
+msgstr ""
+
+#. module: flight_event
+#. odoo-javascript
+#: code:addons/flight_event/static/src/components/flight_time_summary/flight_time_summary.xml:0
+#: model:ir.model.fields.selection,name:flight_event.selection__flight_event_time__time_kind__a
+#: model:ir.model.fields.selection,name:flight_event.selection__flight_phase_duration__time_kind__a
+#: model_terms:ir.ui.view,arch_db:flight_event.view_flight_event_time_search
+msgid "Actual"
+msgstr ""
+
+#. module: flight_event
+#: model:ir.model.fields,field_description:flight_event.field_flight_event_time__aircraft_id
+#: model_terms:ir.ui.view,arch_db:flight_event.view_flight_event_time_search
+#: model_terms:ir.ui.view,arch_db:flight_event.view_flight_event_time_tree
+msgid "Aircraft"
+msgstr ""
+
+#. module: flight_event
+#. odoo-javascript
+#: code:addons/flight_event/static/src/components/flight_time_summary/flight_time_summary.xml:0
+msgid "BLK"
+msgstr ""
+
+#. module: flight_event
+#: model:ir.model.fields,field_description:flight_event.field_flight_flight__block_duration
+msgid "Block Duration"
+msgstr ""
+
+#. module: flight_event
+#: model_terms:ir.ui.view,arch_db:flight_event.view_flight_event_time_history_tree
+msgid "Changed By"
+msgstr ""
+
+#. module: flight_event
+#: model_terms:ir.ui.view,arch_db:flight_event.view_flight_event_time_history_tree
+msgid "Changed On"
+msgstr ""
+
+#. module: flight_event
+#. odoo-javascript
+#: code:addons/flight_event/static/src/components/flight_event_time_matrix_field/flight_event_time_matrix_field.xml:0
+msgid "Choose a flight date to start adding events"
+msgstr ""
+
+#. module: flight_event
+#: model:ir.model.fields,field_description:flight_event.field_flight_event_code__code
+msgid "Code"
+msgstr ""
+
+#. module: flight_event
+#: model:ir.model.fields,field_description:flight_event.field_flight_event_time__code_name
+msgid "Code Name"
+msgstr ""
+
+#. module: flight_event
+#: model_terms:ir.ui.view,arch_db:flight_event.view_flight_tree_inherited
+msgid "Create Missing Durations"
+msgstr ""
+
+#. module: flight_event
+#: model:ir.actions.server,name:flight_event.action_create_missing_flight_durations
+msgid "Create Missing Flight Durations"
+msgstr ""
+
+#. module: flight_event
+#: model:ir.model.fields,field_description:flight_event.field_flight_event_code__create_uid
+#: model:ir.model.fields,field_description:flight_event.field_flight_event_time__create_uid
+#: model:ir.model.fields,field_description:flight_event.field_flight_phase__create_uid
+#: model:ir.model.fields,field_description:flight_event.field_flight_phase_duration__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: flight_event
+#: model:ir.model.fields,field_description:flight_event.field_flight_event_code__create_date
+#: model:ir.model.fields,field_description:flight_event.field_flight_event_time__create_date
+#: model:ir.model.fields,field_description:flight_event.field_flight_phase__create_date
+#: model:ir.model.fields,field_description:flight_event.field_flight_phase_duration__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: flight_event
+#: model_terms:ir.ui.view,arch_db:flight_event.view_flight_event_time_search
+msgid "Date"
+msgstr ""
+
+#. module: flight_event
+#: model:ir.model.fields,field_description:flight_event.field_flight_event_code__description
+msgid "Description"
+msgstr ""
+
+#. module: flight_event
+#: model:ir.model.fields,field_description:flight_event.field_flight_event_code__display_name
+#: model:ir.model.fields,field_description:flight_event.field_flight_event_time__display_name
+#: model:ir.model.fields,field_description:flight_event.field_flight_event_time_history__display_name
+#: model:ir.model.fields,field_description:flight_event.field_flight_phase__display_name
+#: model:ir.model.fields,field_description:flight_event.field_flight_phase_duration__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: flight_event
+#: model:ir.model.fields,field_description:flight_event.field_flight_event_time__display_time
+msgid "Display Time"
+msgstr ""
+
+#. module: flight_event
+#: model:ir.model.fields,field_description:flight_event.field_flight_phase_duration__duration
+msgid "Duration (hours)"
+msgstr ""
+
+#. module: flight_event
+#: model:ir.model.fields,field_description:flight_event.field_flight_phase_duration__end_event_id
+msgid "End Event"
+msgstr ""
+
+#. module: flight_event
+#: model:ir.model.fields,field_description:flight_event.field_flight_phase__end_event_code_id
+msgid "End Event Code"
+msgstr ""
+
+#. module: flight_event
+#: model:ir.model.fields,field_description:flight_event.field_flight_event_time__end_durations_ids
+msgid "Ends Durations"
+msgstr ""
+
+#. module: flight_event
+#: model:ir.model.fields,field_description:flight_event.field_flight_event_code__end_phase_ids
+#: model:ir.model.fields,field_description:flight_event.field_flight_event_time__end_phase_ids
+msgid "Ends Phases"
+msgstr ""
+
+#. module: flight_event
+#: model:ir.model.fields.selection,name:flight_event.selection__flight_event_time__time_kind__e
+#: model:ir.model.fields.selection,name:flight_event.selection__flight_phase_duration__time_kind__e
+msgid "Estimated"
+msgstr ""
+
+#. module: flight_event
+#. odoo-javascript
+#: code:addons/flight_event/static/src/components/flight_event_time_matrix_renderer/flight_event_time_matrix_renderer.xml:0
+#: model:ir.model.fields,field_description:flight_event.field_flight_event_time_history__event_id
+msgid "Event"
+msgstr ""
+
+#. module: flight_event
+#: model_terms:ir.ui.view,arch_db:flight_event.view_flight_event_time_search
+msgid "Event Code"
+msgstr ""
+
+#. module: flight_event
+#: model:ir.model.fields,field_description:flight_event.field_flight_flight__event_time_ids
+msgid "Event Times"
+msgstr ""
+
+#. module: flight_event
+#: model:ir.ui.menu,name:flight_event.menu_flight_event_time
+msgid "Event times"
+msgstr ""
+
+#. module: flight_event
+#. odoo-javascript
+#: code:addons/flight_event/static/src/components/flight_time_summary/flight_time_summary.xml:0
+msgid "FLT"
+msgstr ""
+
+#. module: flight_event
+#: model:ir.model,name:flight_event.model_flight_flight
+#: model:ir.model.fields,field_description:flight_event.field_flight_event_time__flight_id
+#: model:ir.model.fields,field_description:flight_event.field_flight_phase_duration__flight_id
+#: model_terms:ir.ui.view,arch_db:flight_event.view_flight_event_time_search
+msgid "Flight"
+msgstr ""
+
+#. module: flight_event
+#: model:ir.model.fields,field_description:flight_event.field_flight_flight__flight_duration
+msgid "Flight Duration"
+msgstr ""
+
+#. module: flight_event
+#: model:ir.model,name:flight_event.model_flight_event_code
+#: model:ir.model.fields,field_description:flight_event.field_flight_event_time__code_id
+msgid "Flight Event Code"
+msgstr ""
+
+#. module: flight_event
+#: model:ir.actions.act_window,name:flight_event.action_flight_event_code_list
+#: model:ir.ui.menu,name:flight_event.menu_flight_event_code
+msgid "Flight Event Codes"
+msgstr ""
+
+#. module: flight_event
+#: model:ir.model,name:flight_event.model_flight_event_time
+msgid "Flight Event Time"
+msgstr ""
+
+#. module: flight_event
+#: model:ir.model,name:flight_event.model_flight_event_time_history
+msgid "Flight Event Time Change History"
+msgstr ""
+
+#. module: flight_event
+#: model:ir.actions.act_window,name:flight_event.action_flight_event_time_list
+msgid "Flight Event Times"
+msgstr ""
+
+#. module: flight_event
+#: model_terms:ir.ui.view,arch_db:flight_event.view_flight_event_time_calendar
+msgid "Flight Events"
+msgstr ""
+
+#. module: flight_event
+#: model:ir.model,name:flight_event.model_flight_phase
+msgid "Flight Phase"
+msgstr ""
+
+#. module: flight_event
+#: model:ir.model,name:flight_event.model_flight_phase_duration
+msgid "Flight Phase Duration"
+msgstr ""
+
+#. module: flight_event
+#: model:ir.actions.act_window,name:flight_event.action_flight_phase_duration
+msgid "Flight Phase Durations"
+msgstr ""
+
+#. module: flight_event
+#: model:ir.actions.act_window,name:flight_event.action_flight_phase_list
+#: model:ir.ui.menu,name:flight_event.menu_flight_phase
+msgid "Flight Phases"
+msgstr ""
+
+#. module: flight_event
+#: model_terms:ir.ui.view,arch_db:flight_event.view_flight_event_time_search
+msgid "Group By"
+msgstr ""
+
+#. module: flight_event
+#: model:ir.model.fields,field_description:flight_event.field_flight_event_time__has_history
+msgid "Has History"
+msgstr ""
+
+#. module: flight_event
+#: model:ir.model.fields,field_description:flight_event.field_flight_event_time__history_ids
+msgid "History Records"
+msgstr ""
+
+#. module: flight_event
+#. odoo-javascript
+#: code:addons/flight_event/static/src/components/flight_time_summary/flight_time_summary.xml:0
+msgid "IB"
+msgstr ""
+
+#. module: flight_event
+#: model:ir.model.fields,field_description:flight_event.field_flight_event_code__id
+#: model:ir.model.fields,field_description:flight_event.field_flight_event_time__id
+#: model:ir.model.fields,field_description:flight_event.field_flight_event_time_history__id
+#: model:ir.model.fields,field_description:flight_event.field_flight_phase__id
+#: model:ir.model.fields,field_description:flight_event.field_flight_phase_duration__id
+msgid "ID"
+msgstr ""
+
+#. module: flight_event
+#. odoo-javascript
+#: code:addons/flight_event/static/src/components/flight_time_summary/flight_time_summary.xml:0
+msgid "LD"
+msgstr ""
+
+#. module: flight_event
+#: model:ir.model.fields,field_description:flight_event.field_flight_event_code__write_uid
+#: model:ir.model.fields,field_description:flight_event.field_flight_event_time__write_uid
+#: model:ir.model.fields,field_description:flight_event.field_flight_phase__write_uid
+#: model:ir.model.fields,field_description:flight_event.field_flight_phase_duration__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: flight_event
+#: model:ir.model.fields,field_description:flight_event.field_flight_event_code__write_date
+#: model:ir.model.fields,field_description:flight_event.field_flight_event_time__write_date
+#: model:ir.model.fields,field_description:flight_event.field_flight_phase__write_date
+#: model:ir.model.fields,field_description:flight_event.field_flight_phase_duration__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: flight_event
+#: model:ir.model.fields,field_description:flight_event.field_flight_event_code__name
+#: model:ir.model.fields,field_description:flight_event.field_flight_phase__name
+msgid "Name"
+msgstr ""
+
+#. module: flight_event
+#. odoo-javascript
+#: code:addons/flight_event/static/src/components/flight_event_time_matrix_renderer/flight_event_time_matrix_renderer.xml:0
+msgid "Nothing to display."
+msgstr ""
+
+#. module: flight_event
+#. odoo-javascript
+#: code:addons/flight_event/static/src/components/flight_time_summary/flight_time_summary.xml:0
+msgid "OB"
+msgstr ""
+
+#. module: flight_event
+#. odoo-javascript
+#: code:addons/flight_event/static/src/components/flight_time_input_cell/flight_time_input_cell.xml:0
+msgid "Open date/time picker"
+msgstr ""
+
+#. module: flight_event
+#: model:ir.model.fields,field_description:flight_event.field_flight_phase_duration__phase_id
+msgid "Phase"
+msgstr ""
+
+#. module: flight_event
+#: model:ir.model.fields,field_description:flight_event.field_flight_flight__phase_duration_ids
+#: model_terms:ir.ui.view,arch_db:flight_event.flight_event_view_flight_form
+msgid "Phase Durations"
+msgstr ""
+
+#. module: flight_event
+#: model:ir.model.fields.selection,name:flight_event.selection__flight_event_time__time_kind__r
+#: model:ir.model.fields.selection,name:flight_event.selection__flight_phase_duration__time_kind__r
+msgid "Requested"
+msgstr ""
+
+#. module: flight_event
+#. odoo-javascript
+#: code:addons/flight_event/static/src/components/flight_time_summary/flight_time_summary.xml:0
+#: model:ir.model.fields.selection,name:flight_event.selection__flight_event_time__time_kind__s
+#: model:ir.model.fields.selection,name:flight_event.selection__flight_phase_duration__time_kind__s
+#: model_terms:ir.ui.view,arch_db:flight_event.view_flight_event_time_search
+msgid "Scheduled"
+msgstr ""
+
+#. module: flight_event
+#: model:ir.model.fields,field_description:flight_event.field_flight_event_code__sequence
+#: model:ir.model.fields,field_description:flight_event.field_flight_phase__sequence
+msgid "Sequence"
+msgstr ""
+
+#. module: flight_event
+#. odoo-javascript
+#: code:addons/flight_event/static/src/components/flight_time_summary/flight_time_summary.xml:0
+msgid "Set flight date to enter times"
+msgstr ""
+
+#. module: flight_event
+#: model:ir.model.fields,field_description:flight_event.field_flight_phase_duration__start_event_id
+msgid "Start Event"
+msgstr ""
+
+#. module: flight_event
+#: model:ir.model.fields,field_description:flight_event.field_flight_phase__start_event_code_id
+msgid "Start Event Code"
+msgstr ""
+
+#. module: flight_event
+#: model:ir.model.fields,field_description:flight_event.field_flight_event_time__start_durations_ids
+msgid "Starts Durations"
+msgstr ""
+
+#. module: flight_event
+#: model:ir.model.fields,field_description:flight_event.field_flight_event_code__start_phase_ids
+#: model:ir.model.fields,field_description:flight_event.field_flight_event_time__start_phase_ids
+msgid "Starts Phases"
+msgstr ""
+
+#. module: flight_event
+#. odoo-javascript
+#: code:addons/flight_event/static/src/components/flight_time_summary/flight_time_summary.xml:0
+msgid "TO"
+msgstr ""
+
+#. module: flight_event
+#: model:ir.model.fields.selection,name:flight_event.selection__flight_event_time__time_kind__t
+#: model:ir.model.fields.selection,name:flight_event.selection__flight_phase_duration__time_kind__t
+msgid "Target"
+msgstr ""
+
+#. module: flight_event
+#: model:ir.model.constraint,message:flight_event.constraint_flight_event_code_code_unique
+msgid "The event code must be unique!"
+msgstr ""
+
+#. module: flight_event
+#: model:ir.model.fields,field_description:flight_event.field_flight_event_time__time
+#: model:ir.model.fields,field_description:flight_event.field_flight_event_time_history__time
+#: model_terms:ir.ui.view,arch_db:flight_event.view_flight_event_time_history_tree
+msgid "Time"
+msgstr ""
+
+#. module: flight_event
+#: model:ir.model.fields,field_description:flight_event.field_flight_event_time__time_kind
+#: model:ir.model.fields,field_description:flight_event.field_flight_phase_duration__time_kind
+#: model_terms:ir.ui.view,arch_db:flight_event.view_flight_event_time_search
+msgid "Time Kind"
+msgstr ""
+
+#. module: flight_event
+#: model_terms:ir.ui.view,arch_db:flight_event.flight_event_view_flight_form
+msgid "Times"
+msgstr ""
+
+#. module: flight_event
+#: model_terms:ir.ui.view,arch_db:flight_event.view_flight_event_time_search
+msgid "Today"
+msgstr ""
+
+#. module: flight_event
+#. odoo-javascript
+#: code:addons/flight_event/static/src/components/flight_event_time_matrix_renderer/flight_event_time_matrix_renderer.xml:0
+#: code:addons/flight_event/static/src/components/flight_time_summary/flight_time_summary.xml:0
+msgid "UTC"
+msgstr ""
+
+#. module: flight_event
+#: model_terms:ir.ui.view,arch_db:flight_event.view_flight_event_time_search
+msgid "User"
+msgstr ""
+
+#. module: flight_event
+#: model_terms:ir.ui.view,arch_db:flight_event.view_flight_event_time_tree
+msgid "View Time Changes"
+msgstr ""
+
+#. module: flight_event
+#: model:ir.model.fields,field_description:flight_event.field_flight_event_time_history__write_date
+msgid "Write Date"
+msgstr ""
+
+#. module: flight_event
+#: model:ir.model.fields,field_description:flight_event.field_flight_event_time_history__write_uid
+msgid "Write Uid"
+msgstr ""

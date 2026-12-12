@@ -1,0 +1,489 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* flight_aircraft_spec
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-12 13:28+0000\n"
+"PO-Revision-Date: 2026-12-12 13:28+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: flight_aircraft_spec
+#: model:flight.aircraft.spec.code,name:flight_aircraft_spec.spec_air_conditioning
+msgid "Air Conditioning"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:ir.model,name:flight_aircraft_spec.model_flight_aircraft
+#: model:ir.model.fields,field_description:flight_aircraft_spec.field_flight_aircraft_spec__aircraft_id
+msgid "Aircraft"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:ir.model,name:flight_aircraft_spec.model_flight_aircraft_spec
+#: model_terms:ir.ui.view,arch_db:flight_aircraft_spec.view_flight_aircraft_spec_form
+msgid "Aircraft Specification"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:ir.ui.menu,name:flight_aircraft_spec.menu_flight_aircraft_spec_category
+msgid "Aircraft Specification Categories"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:ir.model,name:flight_aircraft_spec.model_flight_aircraft_spec_category
+#: model_terms:ir.ui.view,arch_db:flight_aircraft_spec.view_flight_aircraft_spec_category_form
+msgid "Aircraft Specification Category"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:ir.model,name:flight_aircraft_spec.model_flight_aircraft_spec_code
+#: model_terms:ir.ui.view,arch_db:flight_aircraft_spec.view_flight_aircraft_spec_code_form
+msgid "Aircraft Specification Code"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:ir.ui.menu,name:flight_aircraft_spec.menu_flight_aircraft_spec_code
+msgid "Aircraft Specification Codes"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:ir.actions.act_window,name:flight_aircraft_spec.action_flight_aircraft_spec
+#: model:ir.ui.menu,name:flight_aircraft_spec.menu_flight_aircraft_spec
+msgid "Aircraft Specifications"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:flight.aircraft.spec.category,description:flight_aircraft_spec.category_amenity
+msgid "Aircraft amenities and features"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:flight.aircraft.spec.code,description:flight_aircraft_spec.spec_cargo_door
+msgid "Aircraft features a cargo door"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:flight.aircraft.spec.code,description:flight_aircraft_spec.spec_quiet_cabin
+msgid "Aircraft features a quiet cabin"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:flight.aircraft.spec.code,description:flight_aircraft_spec.spec_refreshments
+msgid "Aircraft features a refreshment center"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:flight.aircraft.spec.code,description:flight_aircraft_spec.spec_lavatory
+msgid "Aircraft features an enclosed aft lavatory"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:flight.aircraft.spec.code,description:flight_aircraft_spec.spec_ice_drawer
+msgid "Aircraft features an ice storage drawer"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:flight.aircraft.spec.code,description:flight_aircraft_spec.spec_cabin_environment_control
+msgid "Aircraft features environment control in the cabin"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:flight.aircraft.spec.code,description:flight_aircraft_spec.spec_leather_seats
+msgid "Aircraft features leather seats"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:flight.aircraft.spec.code,description:flight_aircraft_spec.spec_wifi
+msgid "Aircraft is equipped with Starlink WiFi"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:flight.aircraft.spec.code,description:flight_aircraft_spec.spec_coffee_maker
+msgid "Aircraft is equipped with a coffee maker"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:flight.aircraft.spec.code,description:flight_aircraft_spec.spec_microwave_oven
+msgid "Aircraft is equipped with a microwave and oven combination"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:flight.aircraft.spec.code,description:flight_aircraft_spec.spec_air_conditioning
+msgid "Aircraft is equipped with air conditioning"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:flight.aircraft.spec.code,description:flight_aircraft_spec.spec_entertainment
+msgid "Aircraft is equipped with an entertainment system"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:flight.aircraft.spec.code,description:flight_aircraft_spec.spec_power
+msgid "Aircraft is equipped with power outlets"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:flight.aircraft.spec.category,description:flight_aircraft_spec.category_performance
+msgid "Aircraft performance characteristics"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:flight.aircraft.spec.category,name:flight_aircraft_spec.category_amenity
+msgid "Amenities"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:ir.model.fields.selection,name:flight_aircraft_spec.selection__flight_aircraft_spec_code__code_type__bool
+msgid "Boolean"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:ir.model.fields,field_description:flight_aircraft_spec.field_flight_aircraft_spec__value_bool
+msgid "Boolean Value"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:flight.aircraft.spec.category,name:flight_aircraft_spec.category_cabin
+msgid "Cabin"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:flight.aircraft.spec.code,name:flight_aircraft_spec.spec_cabin_environment_control
+msgid "Cabin Environment Control"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:flight.aircraft.spec.code,name:flight_aircraft_spec.spec_cabin_height
+msgid "Cabin Height"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:flight.aircraft.spec.code,name:flight_aircraft_spec.spec_cabin_length
+msgid "Cabin Length"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:flight.aircraft.spec.code,name:flight_aircraft_spec.spec_cabin_width
+msgid "Cabin Width"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:flight.aircraft.spec.category,description:flight_aircraft_spec.category_cabin
+msgid "Cabin specifications and measurements"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:flight.aircraft.spec.code,name:flight_aircraft_spec.spec_cargo_door
+msgid "Cargo Door"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:ir.model.fields,field_description:flight_aircraft_spec.field_flight_aircraft_spec_code__category_id
+msgid "Category"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:ir.model.constraint,message:flight_aircraft_spec.constraint_flight_aircraft_spec_category_unique_category_code
+msgid "Category code must be unique!"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:ir.model.fields,field_description:flight_aircraft_spec.field_flight_aircraft_spec_category__code
+#: model:ir.model.fields,field_description:flight_aircraft_spec.field_flight_aircraft_spec_code__code
+msgid "Code"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:ir.model.fields,field_description:flight_aircraft_spec.field_flight_aircraft_spec__code_type
+msgid "Code Type"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:flight.aircraft.spec.code,name:flight_aircraft_spec.spec_coffee_maker
+msgid "Coffee Maker"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:ir.model.fields,field_description:flight_aircraft_spec.field_flight_aircraft_spec__create_uid
+#: model:ir.model.fields,field_description:flight_aircraft_spec.field_flight_aircraft_spec_category__create_uid
+#: model:ir.model.fields,field_description:flight_aircraft_spec.field_flight_aircraft_spec_code__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:ir.model.fields,field_description:flight_aircraft_spec.field_flight_aircraft_spec__create_date
+#: model:ir.model.fields,field_description:flight_aircraft_spec.field_flight_aircraft_spec_category__create_date
+#: model:ir.model.fields,field_description:flight_aircraft_spec.field_flight_aircraft_spec_code__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:flight.aircraft.spec.code,name:flight_aircraft_spec.spec_cruise_speed
+msgid "Cruise Speed"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:ir.model.fields,field_description:flight_aircraft_spec.field_flight_aircraft_spec_code__default_uom_id
+msgid "Default Unit of Measure"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:ir.model.fields,help:flight_aircraft_spec.field_flight_aircraft_spec_code__default_uom_id
+msgid "Default unit of measure for this specification code"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:ir.model.fields,field_description:flight_aircraft_spec.field_flight_aircraft_spec_category__description
+#: model:ir.model.fields,field_description:flight_aircraft_spec.field_flight_aircraft_spec_code__description
+msgid "Description"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:ir.model.fields,field_description:flight_aircraft_spec.field_flight_aircraft_spec__display_name
+#: model:ir.model.fields,field_description:flight_aircraft_spec.field_flight_aircraft_spec_category__display_name
+#: model:ir.model.fields,field_description:flight_aircraft_spec.field_flight_aircraft_spec_code__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:flight.aircraft.spec.code,name:flight_aircraft_spec.spec_lavatory
+msgid "Enclosed Aft Lavatory"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:flight.aircraft.spec.code,name:flight_aircraft_spec.spec_entertainment
+msgid "Entertainment System"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:ir.model.fields.selection,name:flight_aircraft_spec.selection__flight_aircraft_spec_code__code_type__float
+msgid "Float"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:ir.model.fields,field_description:flight_aircraft_spec.field_flight_aircraft_spec__value_float
+msgid "Float Value"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:flight.aircraft.spec.code,description:flight_aircraft_spec.spec_cabin_height
+msgid "Height of the aircraft cabin"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:ir.model.fields,field_description:flight_aircraft_spec.field_flight_aircraft_spec__id
+#: model:ir.model.fields,field_description:flight_aircraft_spec.field_flight_aircraft_spec_category__id
+#: model:ir.model.fields,field_description:flight_aircraft_spec.field_flight_aircraft_spec_code__id
+msgid "ID"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:flight.aircraft.spec.code,name:flight_aircraft_spec.spec_ice_drawer
+msgid "Ice Drawer"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model_terms:ir.ui.view,arch_db:flight_aircraft_spec.view_flight_aircraft_form_inherit_spec
+msgid "Images"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:ir.model.fields,field_description:flight_aircraft_spec.field_flight_aircraft_spec__write_uid
+#: model:ir.model.fields,field_description:flight_aircraft_spec.field_flight_aircraft_spec_category__write_uid
+#: model:ir.model.fields,field_description:flight_aircraft_spec.field_flight_aircraft_spec_code__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:ir.model.fields,field_description:flight_aircraft_spec.field_flight_aircraft_spec__write_date
+#: model:ir.model.fields,field_description:flight_aircraft_spec.field_flight_aircraft_spec_category__write_date
+#: model:ir.model.fields,field_description:flight_aircraft_spec.field_flight_aircraft_spec_code__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:flight.aircraft.spec.code,name:flight_aircraft_spec.spec_leather_seats
+msgid "Leather Seats"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:flight.aircraft.spec.code,description:flight_aircraft_spec.spec_cabin_length
+msgid "Length of the aircraft cabin"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:flight.aircraft.spec.category,name:flight_aircraft_spec.category_load
+msgid "Load"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:flight.aircraft.spec.code,name:flight_aircraft_spec.spec_luggage_capacity
+msgid "Luggage Capacity"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:flight.aircraft.spec.code,description:flight_aircraft_spec.spec_range
+msgid "Maximum flight range of the aircraft"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:flight.aircraft.spec.code,description:flight_aircraft_spec.spec_luggage_capacity
+msgid "Maximum luggage volume load"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:flight.aircraft.spec.code,description:flight_aircraft_spec.spec_passenger_capacity
+msgid "Maximum number of passengers the aircraft can accommodate"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:flight.aircraft.spec.code,description:flight_aircraft_spec.spec_useful_load
+msgid "Maximum useful load load including passengers, cargo, and fuel"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:flight.aircraft.spec.code,name:flight_aircraft_spec.spec_microwave_oven
+msgid "Microwave & Oven"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:ir.model.fields,field_description:flight_aircraft_spec.field_flight_aircraft_spec_category__name
+#: model:ir.model.fields,field_description:flight_aircraft_spec.field_flight_aircraft_spec_code__name
+msgid "Name"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:flight.aircraft.spec.code,description:flight_aircraft_spec.spec_cruise_speed
+msgid "Normal cruising speed of the aircraft"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:ir.model.constraint,message:flight_aircraft_spec.constraint_flight_aircraft_spec_unique_aircraft_spec
+msgid "Only one specification of each code_type per aircraft is allowed!"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:flight.aircraft.spec.code,name:flight_aircraft_spec.spec_passenger_capacity
+msgid "Passenger Capacity"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:flight.aircraft.spec.category,description:flight_aircraft_spec.category_load
+msgid "Passenger and cargo load"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:flight.aircraft.spec.category,name:flight_aircraft_spec.category_performance
+msgid "Performance"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:flight.aircraft.spec.code,name:flight_aircraft_spec.spec_power
+msgid "Power Outlets"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:flight.aircraft.spec.code,name:flight_aircraft_spec.spec_quiet_cabin
+msgid "Quiet Cabin"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:flight.aircraft.spec.code,name:flight_aircraft_spec.spec_range
+msgid "Range"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:flight.aircraft.spec.code,name:flight_aircraft_spec.spec_refreshments
+msgid "Refreshment Center"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:ir.model.fields,field_description:flight_aircraft_spec.field_flight_aircraft__seat_map_1920
+msgid "Seat Map"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model_terms:ir.ui.view,arch_db:flight_aircraft_spec.view_flight_aircraft_form_inherit_spec
+msgid "Seat Map (1920)"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:ir.model.fields,field_description:flight_aircraft_spec.field_flight_aircraft_spec__sequence
+#: model:ir.model.fields,field_description:flight_aircraft_spec.field_flight_aircraft_spec_category__sequence
+#: model:ir.model.fields,field_description:flight_aircraft_spec.field_flight_aircraft_spec_code__sequence
+msgid "Sequence"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:ir.actions.act_window,name:flight_aircraft_spec.action_flight_aircraft_spec_category
+msgid "Specification Categories"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:ir.model.fields,field_description:flight_aircraft_spec.field_flight_aircraft_spec__code_id
+msgid "Specification Code"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:ir.actions.act_window,name:flight_aircraft_spec.action_flight_aircraft_spec_code
+msgid "Specification Codes"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:ir.model.constraint,message:flight_aircraft_spec.constraint_flight_aircraft_spec_code_unique_spec_code
+msgid "Specification code must be unique!"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:ir.model.fields,field_description:flight_aircraft_spec.field_flight_aircraft__spec_ids
+#: model_terms:ir.ui.view,arch_db:flight_aircraft_spec.view_flight_aircraft_form_inherit_spec
+msgid "Specifications"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:flight.aircraft.spec.code,name:flight_aircraft_spec.spec_wifi
+msgid "Starlink WiFi"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:ir.model.fields.selection,name:flight_aircraft_spec.selection__flight_aircraft_spec_code__code_type__text
+msgid "Text"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:ir.model.fields,field_description:flight_aircraft_spec.field_flight_aircraft_spec__value_text
+msgid "Text Value"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:ir.model.fields,field_description:flight_aircraft_spec.field_flight_aircraft_spec__uom_id
+msgid "Unit of Measure"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:ir.model.fields,help:flight_aircraft_spec.field_flight_aircraft__seat_map_1920
+msgid "Upload a seat map image showing the aircraft's seating configuration"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:flight.aircraft.spec.code,name:flight_aircraft_spec.spec_useful_load
+msgid "Useful Load"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:ir.model.fields,field_description:flight_aircraft_spec.field_flight_aircraft_spec_code__code_type
+msgid "Value Type"
+msgstr ""
+
+#. module: flight_aircraft_spec
+#: model:flight.aircraft.spec.code,description:flight_aircraft_spec.spec_cabin_width
+msgid "Width of the aircraft cabin"
+msgstr ""

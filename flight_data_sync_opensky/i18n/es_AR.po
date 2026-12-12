@@ -1,0 +1,547 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* flight_data_sync_opensky
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-12 13:28+0000\n"
+"PO-Revision-Date: 2026-12-12 13:28+0000\n"
+"Last-Translator: \n"
+"Language-Team: Spanish (Argentina)\n"
+"Language: es_AR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. module: flight_data_sync_opensky
+#: model_terms:ir.ui.view,arch_db:flight_data_sync_opensky.view_flight_data_provider_form_opensky
+msgid ""
+"<strong>API Base:</strong> Leave empty to use default (https://opensky-"
+"network.org/api)"
+msgstr ""
+"<strong>URL base de la API:</strong> dejala vacía para usar la "
+"predeterminada (https://opensky-network.org/api)"
+
+#. module: flight_data_sync_opensky
+#: model_terms:ir.ui.view,arch_db:flight_data_sync_opensky.view_opensky_sync_wizard_form
+msgid "<strong>Create:</strong> Create a new flight in Odoo from OpenSky data"
+msgstr ""
+"<strong>Crear:</strong> crea un nuevo vuelo en Odoo a partir de los datos de"
+" OpenSky"
+
+#. module: flight_data_sync_opensky
+#: model_terms:ir.ui.view,arch_db:flight_data_sync_opensky.view_opensky_sync_wizard_form
+msgid "<strong>How to use:</strong>"
+msgstr "<strong>Cómo usarlo:</strong>"
+
+#. module: flight_data_sync_opensky
+#: model_terms:ir.ui.view,arch_db:flight_data_sync_opensky.view_opensky_sync_wizard_form
+msgid ""
+"<strong>Important:</strong> Date range is limited to <strong>2 days maximum</strong> due to OpenSky Network API limitations.\n"
+"                            The /flights/aircraft endpoint only supports queries up to 2 days.\n"
+"                            For longer periods, run the wizard multiple times with different 2-day ranges."
+msgstr ""
+"<strong>Importante:</strong> el rango de fechas está limitado a <strong>2 días como máximo</strong> por las limitaciones de la API de OpenSky Network.\n"
+"                            El endpoint /flights/aircraft solo admite consultas de hasta 2 días.\n"
+"                            Para períodos más largos, ejecutá el asistente varias veces con distintos rangos de 2 días."
+
+#. module: flight_data_sync_opensky
+#: model_terms:ir.ui.view,arch_db:flight_data_sync_opensky.view_flight_data_provider_form_opensky
+msgid "<strong>Note:</strong> Create an account at"
+msgstr "<strong>Nota:</strong> creá una cuenta en"
+
+#. module: flight_data_sync_opensky
+#: model_terms:ir.ui.view,arch_db:flight_data_sync_opensky.view_opensky_sync_wizard_form
+msgid "<strong>Skip:</strong> Do not sync this flight"
+msgstr "<strong>Omitir:</strong> no sincroniza este vuelo"
+
+#. module: flight_data_sync_opensky
+#: model_terms:ir.ui.view,arch_db:flight_data_sync_opensky.view_opensky_sync_wizard_form
+msgid ""
+"<strong>Update:</strong> Update the existing Odoo flight (currently confirms"
+" match)"
+msgstr ""
+"<strong>Actualizar:</strong> actualiza el vuelo existente en Odoo (por ahora"
+" confirma la coincidencia)"
+
+#. module: flight_data_sync_opensky
+#: model_terms:ir.ui.view,arch_db:flight_data_sync_opensky.view_flight_data_provider_form_opensky
+msgid ""
+"<strong>Username/Password:</strong> Optional but recommended for higher rate"
+" limits"
+msgstr ""
+"<strong>Usuario/contraseña:</strong> opcionales, pero recomendados para "
+"obtener límites de uso más altos"
+
+#. module: flight_data_sync_opensky
+#: model:ir.model.fields,field_description:flight_data_sync_opensky.field_opensky_sync_wizard_line__action
+msgid "Action"
+msgstr "Acción"
+
+#. module: flight_data_sync_opensky
+#: model:ir.model.fields,field_description:flight_data_sync_opensky.field_opensky_sync_wizard__aircraft_id
+#: model:ir.model.fields,field_description:flight_data_sync_opensky.field_opensky_sync_wizard_line__aircraft_id
+msgid "Aircraft"
+msgstr "Aeronave"
+
+#. module: flight_data_sync_opensky
+#: model_terms:ir.ui.view,arch_db:flight_data_sync_opensky.view_opensky_sync_wizard_form
+msgid "Aircraft Date Range"
+msgstr "Rango de fechas de la aeronave"
+
+#. module: flight_data_sync_opensky
+#. odoo-python
+#: code:addons/flight_data_sync_opensky/wizard/opensky_sync_wizard.py:0
+msgid "Aircraft must have either ICAO24 address or registration number set"
+msgstr "La aeronave debe tener definida la dirección ICAO24 o la matrícula"
+
+#. module: flight_data_sync_opensky
+#: model_terms:ir.ui.view,arch_db:flight_data_sync_opensky.view_flight_data_provider_form_opensky
+msgid "Anonymous users: ~400 API credits/day"
+msgstr "Usuarios anónimos: ~400 créditos de API por día"
+
+#. module: flight_data_sync_opensky
+#: model_terms:ir.ui.view,arch_db:flight_data_sync_opensky.view_opensky_sync_wizard_form
+msgid "Apply Sync"
+msgstr "Aplicar sincronización"
+
+#. module: flight_data_sync_opensky
+#: model:ir.model.fields,field_description:flight_data_sync_opensky.field_opensky_sync_wizard_line__arrival_id
+msgid "Arrival"
+msgstr "Llegada"
+
+#. module: flight_data_sync_opensky
+#: model_terms:ir.ui.view,arch_db:flight_data_sync_opensky.view_flight_data_provider_form_opensky
+msgid "Authenticated users: ~4000 API credits/day"
+msgstr "Usuarios autenticados: ~4000 créditos de API por día"
+
+#. module: flight_data_sync_opensky
+#: model_terms:ir.ui.view,arch_db:flight_data_sync_opensky.view_flight_data_provider_form_opensky
+msgid "Automatic matching by aircraft, date, departure, and arrival"
+msgstr "Coincidencia automática por aeronave, fecha, salida y llegada"
+
+#. module: flight_data_sync_opensky
+#: model:ir.model.fields,field_description:flight_data_sync_opensky.field_opensky_sync_wizard_line__opensky_callsign
+msgid "Callsign"
+msgstr "Indicativo"
+
+#. module: flight_data_sync_opensky
+#: model_terms:ir.ui.view,arch_db:flight_data_sync_opensky.view_opensky_sync_wizard_form
+msgid "Cancel"
+msgstr "Cancelar"
+
+#. module: flight_data_sync_opensky
+#: model_terms:ir.ui.view,arch_db:flight_data_sync_opensky.view_opensky_sync_wizard_form
+msgid ""
+"Change the <strong>Action</strong> column to control what happens with each "
+"flight."
+msgstr ""
+"Cambiá la columna <strong>Acción</strong> para definir qué ocurre con cada "
+"vuelo."
+
+#. module: flight_data_sync_opensky
+#: model_terms:ir.ui.view,arch_db:flight_data_sync_opensky.view_flight_data_provider_form_opensky
+msgid "Compare OpenSky data with existing flights"
+msgstr "Comparar los datos de OpenSky con los vuelos existentes"
+
+#. module: flight_data_sync_opensky
+#: model:ir.model.fields.selection,name:flight_data_sync_opensky.selection__opensky_sync_wizard__state__compare
+msgid "Compare Results"
+msgstr "Resultados de la comparación"
+
+#. module: flight_data_sync_opensky
+#: model_terms:ir.ui.view,arch_db:flight_data_sync_opensky.view_flight_data_provider_form_opensky
+msgid "Configuration:"
+msgstr "Configuración:"
+
+#. module: flight_data_sync_opensky
+#. odoo-python
+#: code:addons/flight_data_sync_opensky/wizard/opensky_sync_wizard.py:0
+msgid ""
+"Could not find ICAO24 address for aircraft registration %s\n"
+"\n"
+"The automatic lookup failed. This can happen because:\n"
+"• The aircraft is not in OpenSky's database\n"
+"• The registration format is incorrect\n"
+"• The lookup service is temporarily unavailable\n"
+"\n"
+"Please set the ICAO24 address manually:\n"
+"1. Go to Flights → Configuration → Aircraft\n"
+"2. Edit aircraft %s\n"
+"3. Set the ICAO24 field (6-character hex code)\n"
+"\n"
+"You can find ICAO24 addresses at:\n"
+"• https://opensky-network.org/aircraft-database\n"
+"• https://flightaware.com\n"
+"• https://flightradar24.com"
+msgstr ""
+"No se encontró la dirección ICAO24 para la matrícula %s\n"
+"\n"
+"La búsqueda automática falló. Esto puede ocurrir porque:\n"
+"• La aeronave no está en la base de datos de OpenSky\n"
+"• El formato de la matrícula es incorrecto\n"
+"• El servicio de búsqueda no está disponible temporalmente\n"
+"\n"
+"Definí la dirección ICAO24 manualmente:\n"
+"1. Andá a Vuelos → Configuración → Aeronaves\n"
+"2. Editá la aeronave %s\n"
+"3. Completá el campo ICAO24 (código hexadecimal de 6 caracteres)\n"
+"\n"
+"Podés encontrar direcciones ICAO24 en:\n"
+"• https://opensky-network.org/aircraft-database\n"
+"• https://flightaware.com\n"
+"• https://flightradar24.com"
+
+#. module: flight_data_sync_opensky
+#: model:ir.model.fields.selection,name:flight_data_sync_opensky.selection__opensky_sync_wizard_line__action__create
+msgid "Create"
+msgstr "Crear"
+
+#. module: flight_data_sync_opensky
+#: model:ir.model.fields,field_description:flight_data_sync_opensky.field_opensky_sync_wizard__create_uid
+#: model:ir.model.fields,field_description:flight_data_sync_opensky.field_opensky_sync_wizard_line__create_uid
+msgid "Created by"
+msgstr "Creado por"
+
+#. module: flight_data_sync_opensky
+#: model:ir.model.fields,field_description:flight_data_sync_opensky.field_opensky_sync_wizard__create_date
+#: model:ir.model.fields,field_description:flight_data_sync_opensky.field_opensky_sync_wizard_line__create_date
+msgid "Created on"
+msgstr "Creado el"
+
+#. module: flight_data_sync_opensky
+#: model:ir.model.fields,field_description:flight_data_sync_opensky.field_opensky_sync_wizard__date_from
+msgid "Date From"
+msgstr "Fecha desde"
+
+#. module: flight_data_sync_opensky
+#. odoo-python
+#: code:addons/flight_data_sync_opensky/wizard/opensky_sync_wizard.py:0
+msgid "Date From must be before Date To"
+msgstr "La fecha desde debe ser anterior a la fecha hasta"
+
+#. module: flight_data_sync_opensky
+#: model:ir.model.fields,field_description:flight_data_sync_opensky.field_opensky_sync_wizard__date_to
+msgid "Date To"
+msgstr "Fecha hasta"
+
+#. module: flight_data_sync_opensky
+#. odoo-python
+#: code:addons/flight_data_sync_opensky/wizard/opensky_sync_wizard.py:0
+msgid ""
+"Date range cannot exceed 2 days due to OpenSky API limitations.\n"
+"\n"
+"The /flights/aircraft endpoint only supports queries up to 2 days.\n"
+"Please select a smaller range or split your sync into multiple 2-day periods."
+msgstr ""
+"El rango de fechas no puede superar los 2 días por las limitaciones de la API de OpenSky.\n"
+"\n"
+"El endpoint /flights/aircraft solo admite consultas de hasta 2 días.\n"
+"Seleccioná un rango menor o dividí la sincronización en varios períodos de 2 días."
+
+#. module: flight_data_sync_opensky
+#: model:ir.model.fields,field_description:flight_data_sync_opensky.field_opensky_sync_wizard_line__departure_id
+msgid "Departure"
+msgstr "Salida"
+
+#. module: flight_data_sync_opensky
+#: model:ir.model.fields,field_description:flight_data_sync_opensky.field_opensky_sync_wizard__display_name
+#: model:ir.model.fields,field_description:flight_data_sync_opensky.field_opensky_sync_wizard_line__display_name
+msgid "Display Name"
+msgstr "Nombre en pantalla"
+
+#. module: flight_data_sync_opensky
+#: model:ir.model.fields,field_description:flight_data_sync_opensky.field_opensky_sync_wizard_line__flight_duration
+msgid "Duration (hours)"
+msgstr "Duración (horas)"
+
+#. module: flight_data_sync_opensky
+#. odoo-python
+#: code:addons/flight_data_sync_opensky/wizard/opensky_sync_wizard.py:0
+msgid "Error fetching data from OpenSky Network: %s"
+msgstr "Error al obtener datos de OpenSky Network: %s"
+
+#. module: flight_data_sync_opensky
+#: model:ir.model.fields.selection,name:flight_data_sync_opensky.selection__opensky_sync_wizard_line__status__existing
+msgid "Existing"
+msgstr "Existente"
+
+#. module: flight_data_sync_opensky
+#: model:ir.model.fields,field_description:flight_data_sync_opensky.field_opensky_sync_wizard_line__existing_flight_id
+msgid "Existing Flight"
+msgstr "Vuelo existente"
+
+#. module: flight_data_sync_opensky
+#: model:ir.model.fields,field_description:flight_data_sync_opensky.field_opensky_sync_wizard__existing_flights
+msgid "Existing Flights"
+msgstr "Vuelos existentes"
+
+#. module: flight_data_sync_opensky
+#: model_terms:ir.ui.view,arch_db:flight_data_sync_opensky.view_flight_data_provider_form_opensky
+msgid "Features:"
+msgstr "Características:"
+
+#. module: flight_data_sync_opensky
+#: model_terms:ir.ui.view,arch_db:flight_data_sync_opensky.view_opensky_sync_wizard_form
+msgid "Fetch Flights"
+msgstr "Obtener vuelos"
+
+#. module: flight_data_sync_opensky
+#: model_terms:ir.ui.view,arch_db:flight_data_sync_opensky.view_flight_data_provider_form_opensky
+msgid "Fetch flights by aircraft ICAO24 and date range (max 30 days)"
+msgstr ""
+"Obtener vuelos por ICAO24 de la aeronave y rango de fechas (máximo 30 días)"
+
+#. module: flight_data_sync_opensky
+#: model:ir.model.fields,field_description:flight_data_sync_opensky.field_opensky_sync_wizard_line__opensky_first_seen
+msgid "First Seen (UTC)"
+msgstr "Primera detección (UTC)"
+
+#. module: flight_data_sync_opensky
+#: model_terms:ir.ui.view,arch_db:flight_data_sync_opensky.view_opensky_sync_wizard_form
+msgid "Flight Comparison"
+msgstr "Comparación de vuelos"
+
+#. module: flight_data_sync_opensky
+#: model:ir.model.fields,field_description:flight_data_sync_opensky.field_opensky_sync_wizard__comparison_line_ids
+msgid "Flight Comparisons"
+msgstr "Comparaciones de vuelos"
+
+#. module: flight_data_sync_opensky
+#: model:ir.model,name:flight_data_sync_opensky.model_flight_data_provider
+msgid "Flight Data Provider"
+msgstr "Proveedor de datos de vuelo"
+
+#. module: flight_data_sync_opensky
+#: model:ir.model.fields,field_description:flight_data_sync_opensky.field_opensky_sync_wizard_line__date
+msgid "Flight Date"
+msgstr "Fecha de vuelo"
+
+#. module: flight_data_sync_opensky
+#: model:ir.model.fields,field_description:flight_data_sync_opensky.field_opensky_sync_wizard__flight_ids
+msgid "Flights to Sync"
+msgstr "Vuelos a sincronizar"
+
+#. module: flight_data_sync_opensky
+#: model:ir.model.fields,field_description:flight_data_sync_opensky.field_opensky_sync_wizard__id
+#: model:ir.model.fields,field_description:flight_data_sync_opensky.field_opensky_sync_wizard_line__id
+msgid "ID"
+msgstr "ID"
+
+#. module: flight_data_sync_opensky
+#: model_terms:ir.ui.view,arch_db:flight_data_sync_opensky.view_flight_data_provider_form_opensky
+msgid "Interactive wizard for selective sync"
+msgstr "Asistente interactivo para sincronización selectiva"
+
+#. module: flight_data_sync_opensky
+#: model:ir.model.fields,field_description:flight_data_sync_opensky.field_opensky_sync_wizard_line__opensky_last_seen
+msgid "Last Seen (UTC)"
+msgstr "Última detección (UTC)"
+
+#. module: flight_data_sync_opensky
+#: model:ir.model.fields,field_description:flight_data_sync_opensky.field_opensky_sync_wizard__write_uid
+#: model:ir.model.fields,field_description:flight_data_sync_opensky.field_opensky_sync_wizard_line__write_uid
+msgid "Last Updated by"
+msgstr "Última actualización por"
+
+#. module: flight_data_sync_opensky
+#: model:ir.model.fields,field_description:flight_data_sync_opensky.field_opensky_sync_wizard__write_date
+#: model:ir.model.fields,field_description:flight_data_sync_opensky.field_opensky_sync_wizard_line__write_date
+msgid "Last Updated on"
+msgstr "Última actualización el"
+
+#. module: flight_data_sync_opensky
+#: model:ir.model.fields.selection,name:flight_data_sync_opensky.selection__opensky_sync_wizard_line__status__new
+msgid "New"
+msgstr "Nuevo"
+
+#. module: flight_data_sync_opensky
+#: model:ir.model.fields,field_description:flight_data_sync_opensky.field_opensky_sync_wizard__new_flights
+msgid "New Flights"
+msgstr "Vuelos nuevos"
+
+#. module: flight_data_sync_opensky
+#: model_terms:ir.ui.view,arch_db:flight_data_sync_opensky.view_flight_data_provider_form_opensky
+msgid "OpenSky Network API"
+msgstr "API de OpenSky Network"
+
+#. module: flight_data_sync_opensky
+#: model_terms:ir.ui.view,arch_db:flight_data_sync_opensky.view_flight_data_provider_form_opensky
+msgid "OpenSky Network Information"
+msgstr "Información de OpenSky Network"
+
+#. module: flight_data_sync_opensky
+#: model:ir.model,name:flight_data_sync_opensky.model_opensky_sync_wizard
+msgid "OpenSky Network Sync Wizard"
+msgstr "Asistente de sincronización con OpenSky Network"
+
+#. module: flight_data_sync_opensky
+#: model:ir.model.fields,field_description:flight_data_sync_opensky.field_opensky_sync_wizard__provider_id
+msgid "OpenSky Provider"
+msgstr "Proveedor OpenSky"
+
+#. module: flight_data_sync_opensky
+#: model:ir.model,name:flight_data_sync_opensky.model_opensky_sync_wizard_line
+msgid "OpenSky Sync Comparison Line"
+msgstr "Línea de comparación de sincronización con OpenSky"
+
+#. module: flight_data_sync_opensky
+#. odoo-python
+#: code:addons/flight_data_sync_opensky/wizard/opensky_sync_wizard.py:0
+msgid "Please select an OpenSky provider"
+msgstr "Seleccioná un proveedor de OpenSky"
+
+#. module: flight_data_sync_opensky
+#. odoo-python
+#: code:addons/flight_data_sync_opensky/wizard/opensky_sync_wizard.py:0
+msgid "Please select an aircraft"
+msgstr "Seleccioná una aeronave"
+
+#. module: flight_data_sync_opensky
+#. odoo-python
+#: code:addons/flight_data_sync_opensky/wizard/opensky_sync_wizard.py:0
+msgid "Please select at least one flight"
+msgstr "Seleccioná al menos un vuelo"
+
+#. module: flight_data_sync_opensky
+#: model:ir.model.fields.selection,name:flight_data_sync_opensky.selection__opensky_sync_wizard__state__select
+msgid "Select Mode"
+msgstr "Seleccionar modo"
+
+#. module: flight_data_sync_opensky
+#: model:ir.model.fields,help:flight_data_sync_opensky.field_opensky_sync_wizard__flight_ids
+msgid "Select existing flights to check against OpenSky data"
+msgstr ""
+"Seleccioná los vuelos existentes que querés comparar con los datos de "
+"OpenSky"
+
+#. module: flight_data_sync_opensky
+#: model:ir.model.fields.selection,name:flight_data_sync_opensky.selection__opensky_sync_wizard_line__action__skip
+msgid "Skip"
+msgstr "Omitir"
+
+#. module: flight_data_sync_opensky
+#: model_terms:ir.ui.view,arch_db:flight_data_sync_opensky.view_opensky_sync_wizard_form
+msgid "Specific Flights"
+msgstr "Vuelos específicos"
+
+#. module: flight_data_sync_opensky
+#: model:ir.model.fields,field_description:flight_data_sync_opensky.field_opensky_sync_wizard__state
+msgid "State"
+msgstr "Estado"
+
+#. module: flight_data_sync_opensky
+#: model:ir.model.fields,field_description:flight_data_sync_opensky.field_opensky_sync_wizard_line__status
+msgid "Status"
+msgstr "Estado"
+
+#. module: flight_data_sync_opensky
+#: model_terms:ir.ui.view,arch_db:flight_data_sync_opensky.view_opensky_sync_wizard_form
+msgid "Summary"
+msgstr "Resumen"
+
+#. module: flight_data_sync_opensky
+#: model:ir.model.fields.selection,name:flight_data_sync_opensky.selection__opensky_sync_wizard__sync_mode__aircraft_range
+msgid "Sync Aircraft by Date Range"
+msgstr "Sincronizar aeronave por rango de fechas"
+
+#. module: flight_data_sync_opensky
+#. odoo-python
+#: code:addons/flight_data_sync_opensky/wizard/opensky_sync_wizard.py:0
+msgid "Sync Complete"
+msgstr "Sincronización completa"
+
+#. module: flight_data_sync_opensky
+#: model:ir.model.fields,field_description:flight_data_sync_opensky.field_opensky_sync_wizard__sync_mode
+msgid "Sync Mode"
+msgstr "Modo de sincronización"
+
+#. module: flight_data_sync_opensky
+#: model:ir.model.fields.selection,name:flight_data_sync_opensky.selection__opensky_sync_wizard__sync_mode__flights
+msgid "Sync Specific Flights"
+msgstr "Sincronizar vuelos específicos"
+
+#. module: flight_data_sync_opensky
+#: model:ir.actions.act_window,name:flight_data_sync_opensky.action_opensky_sync_wizard
+#: model_terms:ir.ui.view,arch_db:flight_data_sync_opensky.view_opensky_sync_wizard_form
+msgid "Sync with OpenSky Network"
+msgstr "Sincronizar con OpenSky Network"
+
+#. module: flight_data_sync_opensky
+#. odoo-python
+#: code:addons/flight_data_sync_opensky/wizard/opensky_sync_wizard.py:0
+msgid ""
+"Synchronization complete!\n"
+"\n"
+"Created: %(created)s\n"
+"Updated: %(updated)s\n"
+"Skipped: %(skipped)s"
+msgstr ""
+"¡Sincronización completa!\n"
+"\n"
+"Creados: %(created)s\n"
+"Actualizados: %(updated)s\n"
+"Omitidos: %(skipped)s"
+
+#. module: flight_data_sync_opensky
+#: model_terms:ir.ui.view,arch_db:flight_data_sync_opensky.view_flight_data_provider_form_opensky
+msgid ""
+"The OpenSky Network is a non-profit association providing free access to real-time\n"
+"                            and historical ADS-B flight data for research and non-commercial use."
+msgstr ""
+"OpenSky Network es una asociación sin fines de lucro que ofrece acceso gratuito a datos de vuelo ADS-B\n"
+"                            en tiempo real e históricos para investigación y uso no comercial."
+
+#. module: flight_data_sync_opensky
+#: model:ir.model.fields,field_description:flight_data_sync_opensky.field_opensky_sync_wizard__total_opensky_flights
+msgid "Total OpenSky Flights"
+msgstr "Total de vuelos de OpenSky"
+
+#. module: flight_data_sync_opensky
+#. odoo-python
+#: code:addons/flight_data_sync_opensky/wizard/opensky_sync_wizard.py:0
+msgid ""
+"Unexpected error while looking up ICAO24 for aircraft %s\n"
+"\n"
+"Error: %s\n"
+"\n"
+"Please set the ICAO24 address manually:\n"
+"1. Go to Flights → Configuration → Aircraft\n"
+"2. Edit aircraft %s\n"
+"3. Set the ICAO24 field\n"
+"\n"
+"The automatic lookup is experimental and may not always work."
+msgstr ""
+"Error inesperado al buscar la dirección ICAO24 de la aeronave %s\n"
+"\n"
+"Error: %s\n"
+"\n"
+"Definí la dirección ICAO24 manualmente:\n"
+"1. Andá a Vuelos → Configuración → Aeronaves\n"
+"2. Editá la aeronave %s\n"
+"3. Completá el campo ICAO24\n"
+"\n"
+"La búsqueda automática es experimental y puede no funcionar siempre."
+
+#. module: flight_data_sync_opensky
+#: model:ir.model.fields.selection,name:flight_data_sync_opensky.selection__opensky_sync_wizard_line__action__update
+msgid "Update"
+msgstr "Actualizar"
+
+#. module: flight_data_sync_opensky
+#: model:ir.model.fields,field_description:flight_data_sync_opensky.field_opensky_sync_wizard_line__wizard_id
+msgid "Wizard"
+msgstr "Asistente"
+
+#. module: flight_data_sync_opensky
+#: model_terms:ir.ui.view,arch_db:flight_data_sync_opensky.view_flight_data_provider_form_opensky
+msgid "opensky-network.org"
+msgstr "opensky-network.org"
+
+#. module: flight_data_sync_opensky
+#: model_terms:ir.ui.view,arch_db:flight_data_sync_opensky.view_flight_data_provider_form_opensky
+msgid "to increase your API rate limits."
+msgstr "para aumentar tus límites de uso de la API."

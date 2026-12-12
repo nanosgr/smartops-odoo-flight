@@ -1,0 +1,56 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* flight_uom
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-12 13:28+0000\n"
+"PO-Revision-Date: 2026-12-12 13:28+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: flight_uom
+#: model:uom.category,name:flight_uom.product_uom_categ_distance
+msgid "Distance"
+msgstr ""
+
+#. module: flight_uom
+#: model:uom.category,name:flight_uom.product_uom_categ_speed
+msgid "Speed"
+msgstr ""
+
+#. module: flight_uom
+#: model:uom.uom,name:flight_uom.product_uom_fps
+msgid "fps"
+msgstr ""
+
+#. module: flight_uom
+#: model:uom.uom,name:flight_uom.product_uom_km
+msgid "km"
+msgstr ""
+
+#. module: flight_uom
+#: model:uom.uom,name:flight_uom.product_uom_kph
+msgid "kph"
+msgstr ""
+
+#. module: flight_uom
+#: model:uom.uom,name:flight_uom.product_uom_kt
+msgid "kt"
+msgstr ""
+
+#. module: flight_uom
+#: model:uom.uom,name:flight_uom.product_uom_sm
+msgid "mi"
+msgstr ""
+
+#. module: flight_uom
+#: model:uom.uom,name:flight_uom.product_uom_nm
+msgid "nm"
+msgstr ""

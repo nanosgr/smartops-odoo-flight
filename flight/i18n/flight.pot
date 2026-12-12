@@ -1,0 +1,1144 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* flight
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-12 13:28+0000\n"
+"PO-Revision-Date: 2026-12-12 13:28+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: flight
+#: model:res.groups,comment:flight.group_flight_crew
+msgid ""
+"Access to update flight-related information\n"
+"        "
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_aerodrome__message_needaction
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft__message_needaction
+#: model:ir.model.fields,field_description:flight.field_flight_flight__message_needaction
+msgid "Action Needed"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft__activity_ids
+#: model:ir.model.fields,field_description:flight.field_flight_flight__activity_ids
+msgid "Activities"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft__activity_exception_decoration
+#: model:ir.model.fields,field_description:flight.field_flight_flight__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft__activity_state
+#: model:ir.model.fields,field_description:flight.field_flight_flight__activity_state
+msgid "Activity State"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft__activity_type_icon
+#: model:ir.model.fields,field_description:flight.field_flight_flight__activity_type_icon
+msgid "Activity Type Icon"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields.selection,name:flight.selection__flight_aircraft__equipment_type__aatd
+msgid "Advanced Aircraft Training Device (AATD)"
+msgstr ""
+
+#. module: flight
+#: model:ir.model,name:flight.model_flight_aerodrome
+#: model:ir.model.fields,field_description:flight.field_flight_aerodrome_runway__aerodrome_id
+#: model_terms:ir.ui.view,arch_db:flight.view_flight_aerodrome_runway_search
+msgid "Aerodrome"
+msgstr ""
+
+#. module: flight
+#: model:ir.model,name:flight.model_flight_aerodrome_runway
+msgid "Aerodrome Runway"
+msgstr ""
+
+#. module: flight
+#: model_terms:ir.ui.view,arch_db:flight.view_flight_aerodrome_search
+msgid "Aerodrome code"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_aerodrome__elevation
+msgid "Aerodrome elevation in feet"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.constraint,message:flight.constraint_flight_aerodrome_icao_unique
+msgid "Aerodrome with this ICAO already exists!"
+msgstr ""
+
+#. module: flight
+#: model:ir.actions.act_window,name:flight.action_flight_aerodrome_list
+#: model:ir.ui.menu,name:flight.menu_aerodrome
+msgid "Aerodromes"
+msgstr ""
+
+#. module: flight
+#: model:ir.actions.act_window,name:flight.action_flight_aircraft_list
+#: model:ir.model,name:flight.model_flight_aircraft
+#: model:ir.model.fields,field_description:flight.field_flight_flight__aircraft_id
+#: model:ir.model.fields.selection,name:flight.selection__flight_aircraft__equipment_type__aircraft
+#: model:ir.ui.menu,name:flight.menu_aircraft
+#: model:ir.ui.menu,name:flight.menu_aircraft_list
+#: model:ir.ui.menu,name:flight.menu_flight_aircraft_configuration
+#: model_terms:ir.ui.view,arch_db:flight.view_flight_search
+msgid "Aircraft"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft_class__aircraft_category
+msgid "Aircraft Category"
+msgstr ""
+
+#. module: flight
+#: model:ir.model,name:flight.model_flight_aircraft_class
+msgid "Aircraft Category and Class"
+msgstr ""
+
+#. module: flight
+#: model:ir.actions.act_window,name:flight.action_flight_aircraft_class_list
+#: model:ir.ui.menu,name:flight.menu_flight_aircraft_class
+msgid "Aircraft Classes"
+msgstr ""
+
+#. module: flight
+#: model:ir.model,name:flight.model_flight_aircraft_make
+msgid "Aircraft Make"
+msgstr ""
+
+#. module: flight
+#: model:ir.actions.act_window,name:flight.action_flight_aircraft_make_list
+#: model:ir.ui.menu,name:flight.menu_flight_aircraft_make
+msgid "Aircraft Makes"
+msgstr ""
+
+#. module: flight
+#: model:ir.model,name:flight.model_flight_aircraft_model
+msgid "Aircraft Model"
+msgstr ""
+
+#. module: flight
+#: model:ir.model,name:flight.model_flight_aircraft_model_tag
+msgid "Aircraft Model Tag"
+msgstr ""
+
+#. module: flight
+#: model:ir.actions.act_window,name:flight.action_flight_aircraft_model_tag_list
+#: model:ir.ui.menu,name:flight.menu_flight_aircraft_model_tag
+msgid "Aircraft Model Tags"
+msgstr ""
+
+#. module: flight
+#: model:ir.actions.act_window,name:flight.action_flight_aircraft_model_list
+#: model:ir.ui.menu,name:flight.menu_flight_aircraft_model
+msgid "Aircraft Models"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft_class__name
+msgid "Aircraft class"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft__registration
+#: model_terms:ir.ui.view,arch_db:flight.view_flight_aircraft_form
+msgid "Aircraft registration"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft__sn
+msgid "Aircraft serial number"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.constraint,message:flight.constraint_flight_aircraft_registration_unique
+msgid "Aircraft with this registration number already exists!"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields.selection,name:flight.selection__flight_aircraft_class__aircraft_category__airplane
+msgid "Airplane"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields.selection,name:flight.selection__flight_aircraft_model__gear_type__amphibian
+msgid "Amphibian (AM)"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_flight__arrival_id
+#: model_terms:ir.ui.view,arch_db:flight.view_flight_search
+msgid "Arrival"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_aerodrome__message_attachment_count
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft__message_attachment_count
+#: model:ir.model.fields,field_description:flight.field_flight_flight__message_attachment_count
+msgid "Attachment Count"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,help:flight.field_flight_aerodrome__runway_ids
+msgid "Available runways at this aerodrome"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft__avatar_1920
+msgid "Avatar"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft__avatar_1024
+msgid "Avatar 1024"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft__avatar_128
+msgid "Avatar 128"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft__avatar_256
+msgid "Avatar 256"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft__avatar_512
+msgid "Avatar 512"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields.selection,name:flight.selection__flight_aircraft__equipment_type__batd
+msgid "Basic Aircraft Training Device (BATD)"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_aerodrome__city
+#: model_terms:ir.ui.view,arch_db:flight.view_flight_aerodrome_search
+msgid "City"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft_model__class_id
+msgid "Class"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_aerodrome_runway__code
+msgid "Code"
+msgstr ""
+
+#. module: flight
+#: model:ir.ui.menu,name:flight.menu_flight_configuration
+msgid "Configuration"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_flight_crew__partner_id
+msgid "Contact"
+msgstr ""
+
+#. module: flight
+#: model:ir.model,name:flight.model_res_country
+#: model:ir.model.fields,field_description:flight.field_flight_aerodrome__country_id
+#: model_terms:ir.ui.view,arch_db:flight.view_flight_aerodrome_search
+msgid "Country"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_aerodrome__country_code
+msgid "Country Code"
+msgstr ""
+
+#. module: flight
+#: model:ir.actions.act_window,name:flight.action_res_country_icao_prefixes
+#: model:ir.ui.menu,name:flight.menu_res_country_icao_prefixes
+#: model_terms:ir.ui.view,arch_db:flight.view_res_country_list_icao_prefixes
+msgid "Country ICAO Prefixes"
+msgstr ""
+
+#. module: flight
+#: model_terms:ir.actions.act_window,help:flight.action_flight_aerodrome_runway
+msgid "Create your first Runway"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_aerodrome__create_uid
+#: model:ir.model.fields,field_description:flight.field_flight_aerodrome_runway__create_uid
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft__create_uid
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft_class__create_uid
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft_make__create_uid
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft_model__create_uid
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft_model_tag__create_uid
+#: model:ir.model.fields,field_description:flight.field_flight_flight__create_uid
+#: model:ir.model.fields,field_description:flight.field_flight_flight_crew__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_aerodrome__create_date
+#: model:ir.model.fields,field_description:flight.field_flight_aerodrome_runway__create_date
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft__create_date
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft_class__create_date
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft_make__create_date
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft_model__create_date
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft_model_tag__create_date
+#: model:ir.model.fields,field_description:flight.field_flight_flight__create_date
+#: model:ir.model.fields,field_description:flight.field_flight_flight_crew__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: flight
+#: model:ir.ui.menu,name:flight.menu_crew
+#: model:res.groups,name:flight.group_flight_crew
+#: model_terms:ir.ui.view,arch_db:flight.view_flight_form
+msgid "Crew"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_flight__crew_ids
+msgid "Crew Members"
+msgstr ""
+
+#. module: flight
+#: model_terms:ir.ui.view,arch_db:flight.view_flight_search
+msgid "Date"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft__dom
+msgid "Date/year of manufacture"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_flight__departure_id
+#: model_terms:ir.ui.view,arch_db:flight.view_flight_search
+msgid "Departure"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields.selection,name:flight.selection__flight_aircraft_model__engine_type__diesel
+msgid "Diesel"
+msgstr ""
+
+#. module: flight
+#: model:res.groups,name:flight.group_flight_dispatcher
+msgid "Dispatcher"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_aerodrome__display_name
+#: model:ir.model.fields,field_description:flight.field_flight_aerodrome_runway__display_name
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft__display_name
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft_class__display_name
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft_make__display_name
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft_model__display_name
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft_model_tag__display_name
+#: model:ir.model.fields,field_description:flight.field_flight_flight__display_name
+#: model:ir.model.fields,field_description:flight.field_flight_flight_crew__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields.selection,name:flight.selection__flight_aircraft_model__engine_type__electric
+msgid "Electric"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft_model__engine_type
+msgid "Engine Type"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft__equipment_type
+msgid "Equipment Type"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_aerodrome__lid
+msgid "FAA identifier"
+msgstr ""
+
+#. module: flight
+#. odoo-python
+#: code:addons/flight/models/flight_aerodrome_runway.py:0
+msgid "First two characters must be digits"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields.selection,name:flight.selection__flight_aircraft_model__gear_type__fixed_tailwheel
+msgid "Fixed Tailwheel (FC)"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields.selection,name:flight.selection__flight_aircraft_model__gear_type__fixed_tricycle
+msgid "Fixed Tricycle (FT)"
+msgstr ""
+
+#. module: flight
+#: model:ir.model,name:flight.model_flight_flight
+#: model:ir.model.fields,field_description:flight.field_flight_flight_crew__flight_id
+msgid "Flight"
+msgstr ""
+
+#. module: flight
+#: model:ir.model,name:flight.model_flight_flight_crew
+msgid "Flight Crew Assignment"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_flight__date
+msgid "Flight Date"
+msgstr ""
+
+#. module: flight
+#: model:ir.model,name:flight.model_flight_lock_mixin
+msgid "Flight Lock Mixin"
+msgstr ""
+
+#. module: flight
+#: model:ir.module.category,name:flight.module_category_flight
+msgid "Flight Management"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields.selection,name:flight.selection__flight_aircraft__equipment_type__ftd
+msgid "Flight Training Device (FTD)"
+msgstr ""
+
+#. module: flight
+#: model:ir.actions.act_window,name:flight.action_flight_flight_list
+#: model:ir.ui.menu,name:flight.menu_flight
+#: model:ir.ui.menu,name:flight.menu_flight_flight_configuration
+#: model:ir.ui.menu,name:flight.menu_flight_list
+#: model:ir.ui.menu,name:flight.menu_flight_root
+msgid "Flights"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields.selection,name:flight.selection__flight_aircraft_model__gear_type__floats
+msgid "Floats (FL)"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_aerodrome__message_follower_ids
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft__message_follower_ids
+#: model:ir.model.fields,field_description:flight.field_flight_flight__message_follower_ids
+msgid "Followers"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_aerodrome__message_partner_ids
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft__message_partner_ids
+#: model:ir.model.fields,field_description:flight.field_flight_flight__message_partner_ids
+msgid "Followers (Partners)"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,help:flight.field_flight_aircraft__activity_type_icon
+#: model:ir.model.fields,help:flight.field_flight_flight__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields.selection,name:flight.selection__flight_aircraft__equipment_type__ffs
+msgid "Full Flight Simulator (FFS)"
+msgstr ""
+
+#. module: flight
+#: model:res.groups,comment:flight.group_flight_manager
+msgid ""
+"Full access to all flight module features and configuration\n"
+"        "
+msgstr ""
+
+#. module: flight
+#: model:res.groups,comment:flight.group_flight_dispatcher
+msgid ""
+"Full access to manage flights and related data\n"
+"        "
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft_model__gear_type
+msgid "Gear Type"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_aerodrome__latitude
+msgid "Geo Latitude"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_aerodrome__longitude
+msgid "Geo Longitude"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields.selection,name:flight.selection__flight_aircraft_class__aircraft_category__glider
+msgid "Glider"
+msgstr ""
+
+#. module: flight
+#: model_terms:ir.ui.view,arch_db:flight.view_flight_aerodrome_runway_search
+#: model_terms:ir.ui.view,arch_db:flight.view_flight_aircraft_search
+#: model_terms:ir.ui.view,arch_db:flight.view_flight_search
+msgid "Group By"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_aerodrome__has_message
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft__has_message
+#: model:ir.model.fields,field_description:flight.field_flight_flight__has_message
+msgid "Has Message"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_aerodrome__iata
+msgid "IATA identifier"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,help:flight.field_flight_aircraft__icao24
+msgid ""
+"ICAO 24-bit address in hexadecimal format (e.g., ABC123). Required for "
+"flight data synchronization with services like OpenSky Network."
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_res_country__icao_prefixes
+msgid "ICAO Prefixes"
+msgstr ""
+
+#. module: flight
+#: model_terms:ir.ui.view,arch_db:flight.view_res_country_search_icao_prefixes
+msgid "ICAO Prefixes set"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_aerodrome__icao
+msgid "ICAO identifier"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft_model__code
+msgid "ICAO type code"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft__icao24
+msgid "ICAO24 Address"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_aerodrome__id
+#: model:ir.model.fields,field_description:flight.field_flight_aerodrome_runway__id
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft__id
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft_class__id
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft_make__id
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft_model__id
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft_model_tag__id
+#: model:ir.model.fields,field_description:flight.field_flight_flight__id
+#: model:ir.model.fields,field_description:flight.field_flight_flight_crew__id
+msgid "ID"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft__activity_exception_icon
+#: model:ir.model.fields,field_description:flight.field_flight_flight__activity_exception_icon
+msgid "Icon"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,help:flight.field_flight_aircraft__activity_exception_icon
+#: model:ir.model.fields,help:flight.field_flight_flight__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,help:flight.field_flight_aerodrome__message_needaction
+#: model:ir.model.fields,help:flight.field_flight_aircraft__message_needaction
+#: model:ir.model.fields,help:flight.field_flight_flight__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,help:flight.field_flight_aerodrome__message_has_error
+#: model:ir.model.fields,help:flight.field_flight_aircraft__message_has_error
+#: model:ir.model.fields,help:flight.field_flight_flight__message_has_error
+msgid "If checked, some messages have a delivery error."
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft__image_1920
+msgid "Image"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft__image_1024
+msgid "Image 1024"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft__image_128
+msgid "Image 128"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft__image_256
+msgid "Image 256"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft__image_512
+msgid "Image 512"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_aerodrome__message_is_follower
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft__message_is_follower
+#: model:ir.model.fields,field_description:flight.field_flight_flight__message_is_follower
+msgid "Is Follower"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,help:flight.field_flight_flight__map_data
+msgid "JSON data containing paths and markers for map display"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_aerodrome__write_uid
+#: model:ir.model.fields,field_description:flight.field_flight_aerodrome_runway__write_uid
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft__write_uid
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft_class__write_uid
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft_make__write_uid
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft_model__write_uid
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft_model_tag__write_uid
+#: model:ir.model.fields,field_description:flight.field_flight_flight__write_uid
+#: model:ir.model.fields,field_description:flight.field_flight_flight_crew__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_aerodrome__write_date
+#: model:ir.model.fields,field_description:flight.field_flight_aerodrome_runway__write_date
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft__write_date
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft_class__write_date
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft_make__write_date
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft_model__write_date
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft_model_tag__write_date
+#: model:ir.model.fields,field_description:flight.field_flight_flight__write_date
+#: model:ir.model.fields,field_description:flight.field_flight_flight_crew__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: flight
+#. odoo-python
+#: code:addons/flight/models/flight_aerodrome.py:0
+msgid "Latitude must be between -90 and 90 degrees. Got: %s"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_aerodrome_runway__length
+msgid "Length"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_aerodrome_runway__length_uom_id
+msgid "Length UoM"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields.selection,name:flight.selection__flight_aircraft_class__aircraft_category__lighter_than_air
+msgid "Lighter than Air"
+msgstr ""
+
+#. module: flight
+#: model_terms:ir.ui.view,arch_db:flight.view_flight_form
+msgid "Lock"
+msgstr ""
+
+#. module: flight
+#: model:ir.actions.server,name:flight.action_lock_flights
+msgid "Lock Selected Flights"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_flight__locked
+#: model_terms:ir.ui.view,arch_db:flight.view_flight_search
+msgid "Locked"
+msgstr ""
+
+#. module: flight
+#. odoo-python
+#: code:addons/flight/models/flight_aerodrome.py:0
+msgid "Longitude must be between -180 and 180 degrees. Got: %s"
+msgstr ""
+
+#. module: flight
+#: model_terms:ir.actions.act_window,help:flight.action_res_country_icao_prefixes
+msgid "Maintain the ICAO location-indicator prefixes per country."
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft_model__make_id
+msgid "Make"
+msgstr ""
+
+#. module: flight
+#: model:res.groups,name:flight.group_flight_manager
+msgid "Manager"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_flight__map_data
+msgid "Map Data"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft__mtow
+msgid "Maximum take-off weight"
+msgstr ""
+
+#. module: flight
+#. odoo-python
+#: code:addons/flight/models/flight_aircraft.py:0
+msgid "Maximum take-off weight cannot be negative. Got: %s"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,help:flight.field_flight_aircraft__mtow
+msgid "Maximum take-off weight of the aircraft"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_aerodrome__message_has_error
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft__message_has_error
+#: model:ir.model.fields,field_description:flight.field_flight_flight__message_has_error
+msgid "Message Delivery error"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_aerodrome__message_ids
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft__message_ids
+#: model:ir.model.fields,field_description:flight.field_flight_flight__message_ids
+msgid "Messages"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft__model_id
+#: model_terms:ir.ui.view,arch_db:flight.view_flight_aircraft_search
+msgid "Model"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_aerodrome__municipality
+msgid "Municipality"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft__my_activity_date_deadline
+#: model:ir.model.fields,field_description:flight.field_flight_flight__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_aerodrome__name
+#: model:ir.model.fields,field_description:flight.field_flight_aerodrome_runway__name
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft_make__name
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft_model__name
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft_model_tag__name
+#: model_terms:ir.ui.view,arch_db:flight.view_flight_aerodrome_search
+msgid "Name"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft__activity_date_deadline
+#: model:ir.model.fields,field_description:flight.field_flight_flight__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft__activity_summary
+#: model:ir.model.fields,field_description:flight.field_flight_flight__activity_summary
+msgid "Next Activity Summary"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft__activity_type_id
+#: model:ir.model.fields,field_description:flight.field_flight_flight__activity_type_id
+msgid "Next Activity Type"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields.selection,name:flight.selection__flight_aircraft_model__engine_type__non_powered
+msgid "Non-Powered"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_aerodrome__message_needaction_counter
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft__message_needaction_counter
+#: model:ir.model.fields,field_description:flight.field_flight_flight__message_needaction_counter
+msgid "Number of Actions"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_aerodrome__message_has_error_counter
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft__message_has_error_counter
+#: model:ir.model.fields,field_description:flight.field_flight_flight__message_has_error_counter
+msgid "Number of errors"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,help:flight.field_flight_aerodrome__message_needaction_counter
+#: model:ir.model.fields,help:flight.field_flight_aircraft__message_needaction_counter
+#: model:ir.model.fields,help:flight.field_flight_flight__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,help:flight.field_flight_aerodrome__message_has_error_counter
+#: model:ir.model.fields,help:flight.field_flight_aircraft__message_has_error_counter
+#: model:ir.model.fields,help:flight.field_flight_flight__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft__operator_id
+#: model_terms:ir.ui.view,arch_db:flight.view_flight_aircraft_search
+msgid "Operator"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields.selection,name:flight.selection__flight_aircraft_model__engine_type__piston
+msgid "Piston"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields.selection,name:flight.selection__flight_aircraft_class__aircraft_category__powered_lift
+msgid "Powered Lift"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields.selection,name:flight.selection__flight_aircraft_class__aircraft_category__powered_parachute
+msgid "Powered Parachute"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields.selection,name:flight.selection__flight_aircraft_model__engine_type__radial
+msgid "Radial"
+msgstr ""
+
+#. module: flight
+#: model:res.groups,comment:flight.group_flight_user
+msgid "Read-only access to flight information"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft__activity_user_id
+#: model:ir.model.fields,field_description:flight.field_flight_flight__activity_user_id
+msgid "Responsible User"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields.selection,name:flight.selection__flight_aircraft_model__gear_type__retractable_tailwheel
+msgid "Retractable Tailwheel (RC)"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields.selection,name:flight.selection__flight_aircraft_model__gear_type__retractable_tricycle
+msgid "Retractable Tricycle (RT)"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields.selection,name:flight.selection__flight_aircraft_class__aircraft_category__rotorcraft
+msgid "Rotorcraft"
+msgstr ""
+
+#. module: flight
+#: model_terms:ir.ui.view,arch_db:flight.view_flight_aerodrome_runway_form
+msgid "Runway"
+msgstr ""
+
+#. module: flight
+#: model_terms:ir.ui.view,arch_db:flight.view_flight_aerodrome_runway_search
+msgid "Runway Code"
+msgstr ""
+
+#. module: flight
+#: model_terms:ir.ui.view,arch_db:flight.view_flight_aerodrome_runway_search
+msgid "Runway Name"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,help:flight.field_flight_aerodrome_runway__code
+msgid "Runway code (e.g., 05R, 23L, 88)"
+msgstr ""
+
+#. module: flight
+#. odoo-python
+#: code:addons/flight/models/flight_aerodrome_runway.py:0
+msgid "Runway code must be 2-3 characters"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.constraint,message:flight.constraint_flight_aerodrome_runway_unique_runway_per_aerodrome
+msgid "Runway code must be unique per aerodrome!"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,help:flight.field_flight_aerodrome_runway__length
+msgid "Runway length"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,help:flight.field_flight_aerodrome_runway__name
+msgid "Runway name (e.g., KORD 05R)"
+msgstr ""
+
+#. module: flight
+#. odoo-python
+#: code:addons/flight/models/flight_aerodrome_runway.py:0
+msgid "Runway number must be between 01 and 36"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,help:flight.field_flight_aerodrome_runway__width
+msgid "Runway width"
+msgstr ""
+
+#. module: flight
+#: model:ir.actions.act_window,name:flight.action_flight_aerodrome_runway
+#: model:ir.model.fields,field_description:flight.field_flight_aerodrome__runway_ids
+#: model:ir.ui.menu,name:flight.menu_flight_aerodrome_runway
+#: model_terms:ir.ui.view,arch_db:flight.view_flight_aerodrome_form
+#: model_terms:ir.ui.view,arch_db:flight.view_flight_aerodrome_runway_list
+msgid "Runways"
+msgstr ""
+
+#. module: flight
+#: model_terms:ir.actions.act_window,help:flight.action_flight_aerodrome_runway
+msgid ""
+"Runways define landing and takeoff strips at aerodromes. Each runway has a "
+"unique code (e.g., 05R, 23L)."
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,help:flight.field_flight_flight__date
+msgid "Scheduled date of flight"
+msgstr ""
+
+#. module: flight
+#: model_terms:ir.ui.view,arch_db:flight.view_flight_aerodrome_runway_search
+msgid "Search Runways"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,help:flight.field_flight_aircraft_class__aircraft_category
+msgid "Select the category of the aircraft"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,help:flight.field_flight_aircraft_model__engine_type
+msgid "Select the engine type of the aircraft"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,help:flight.field_flight_aircraft_model__gear_type
+msgid "Select the gear type of the aircraft"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields.selection,name:flight.selection__flight_aircraft_model__gear_type__skids
+msgid "Skids"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields.selection,name:flight.selection__flight_aircraft_model__gear_type__skis
+msgid "Skis"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,help:flight.field_res_country__icao_prefixes
+msgid ""
+"Space-separated ICAO location-indicator prefixes that belong to this "
+"country, used to resolve overflown FIRs and aerodrome codes to countries. "
+"Longest match wins."
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,help:flight.field_flight_aircraft__activity_state
+#: model:ir.model.fields,help:flight.field_flight_flight__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft_model__tag_ids
+msgid "Tag"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,help:flight.field_flight_aerodrome__country_code
+msgid ""
+"The ISO country code in two chars. \n"
+"You can use this field for quick search."
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,help:flight.field_flight_aircraft__operator_id
+msgid "The company or individual operating this aircraft"
+msgstr ""
+
+#. module: flight
+#: model_terms:ir.actions.act_window,help:flight.action_res_country_icao_prefixes
+msgid ""
+"These resolve the FIRs / aerodrome codes in a flight plan to\n"
+"                countries (longest match wins). The defaults are derived from\n"
+"                the airportsdata dataset; refine them here as needed."
+msgstr ""
+
+#. module: flight
+#. odoo-python
+#: code:addons/flight/models/flight_aerodrome_runway.py:0
+msgid "Third character must be L, R, or C"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_aerodrome__tz
+msgid "Timezone"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields.selection,name:flight.selection__flight_aircraft_model__engine_type__turbofan
+msgid "Turbofan"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields.selection,name:flight.selection__flight_aircraft_model__engine_type__turbojet
+msgid "Turbojet"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields.selection,name:flight.selection__flight_aircraft_model__engine_type__turboprop
+msgid "Turboprop"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields.selection,name:flight.selection__flight_aircraft_model__engine_type__turboshaft
+msgid "Turboshaft"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,help:flight.field_flight_aircraft__activity_exception_decoration
+#: model:ir.model.fields,help:flight.field_flight_flight__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,help:flight.field_flight_aerodrome_runway__length_uom_id
+msgid "Unit of measure for runway length"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,help:flight.field_flight_aerodrome_runway__width_uom_id
+msgid "Unit of measure for runway width"
+msgstr ""
+
+#. module: flight
+#: model_terms:ir.ui.view,arch_db:flight.view_flight_form
+msgid "Unlock"
+msgstr ""
+
+#. module: flight
+#: model:ir.actions.server,name:flight.action_unlock_flights
+msgid "Unlock Selected Flights"
+msgstr ""
+
+#. module: flight
+#: model_terms:ir.ui.view,arch_db:flight.view_flight_search
+msgid "Unlocked"
+msgstr ""
+
+#. module: flight
+#: model:res.groups,name:flight.group_flight_user
+msgid "User"
+msgstr ""
+
+#. module: flight
+#: model:ir.module.category,description:flight.module_category_flight
+msgid ""
+"User access level for the Flight module\n"
+"        "
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields.selection,name:flight.selection__flight_aircraft_class__aircraft_category__weight_shift_control
+msgid "Weight Shift Control"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_aircraft__weight_uom_id
+msgid "Weight Unit of Measure"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_aerodrome_runway__width
+msgid "Width"
+msgstr ""
+
+#. module: flight
+#: model:ir.model.fields,field_description:flight.field_flight_aerodrome_runway__width_uom_id
+msgid "Width UoM"
+msgstr ""
+
+#. module: flight
+#. odoo-python
+#: code:addons/flight/models/flight_lock_mixin.py:0
+msgid "You cannot create records for locked flight: %s"
+msgstr ""
+
+#. module: flight
+#. odoo-python
+#: code:addons/flight/models/flight_lock_mixin.py:0
+msgid "You cannot delete records of a locked flight."
+msgstr ""
+
+#. module: flight
+#. odoo-python
+#: code:addons/flight/models/flight_lock_mixin.py:0
+msgid "You cannot modify locked flights."
+msgstr ""
+
+#. module: flight
+#: model_terms:ir.ui.view,arch_db:flight.view_res_country_form_icao_prefixes
+#: model_terms:ir.ui.view,arch_db:flight.view_res_country_list_icao_prefixes
+msgid "e.g. EH  or  ED ET"
+msgstr ""
+
+#. module: flight
+#: model_terms:ir.ui.view,arch_db:flight.view_flight_aircraft_form
+msgid "e.g., ABC123"
+msgstr ""

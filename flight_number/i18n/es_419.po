@@ -1,0 +1,101 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* flight_number
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-12 13:28+0000\n"
+"PO-Revision-Date: 2026-12-12 13:28+0000\n"
+"Last-Translator: \n"
+"Language-Team: Spanish (Latin America)\n"
+"Language: es_419\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. module: flight_number
+#: model:ir.model.fields,field_description:flight_number.field_flight_number__create_uid
+#: model:ir.model.fields,field_description:flight_number.field_flight_prefix__create_uid
+msgid "Created by"
+msgstr "Creado por"
+
+#. module: flight_number
+#: model:ir.model.fields,field_description:flight_number.field_flight_number__create_date
+#: model:ir.model.fields,field_description:flight_number.field_flight_prefix__create_date
+msgid "Created on"
+msgstr "Creado el"
+
+#. module: flight_number
+#: model:ir.model.fields,field_description:flight_number.field_flight_prefix__description
+msgid "Description"
+msgstr "Descripción"
+
+#. module: flight_number
+#: model:ir.model.fields,field_description:flight_number.field_flight_number__display_name
+#: model:ir.model.fields,field_description:flight_number.field_flight_prefix__display_name
+msgid "Display Name"
+msgstr "Nombre en pantalla"
+
+#. module: flight_number
+#: model:ir.model,name:flight_number.model_flight_flight
+msgid "Flight"
+msgstr "Vuelo"
+
+#. module: flight_number
+#: model:ir.model,name:flight_number.model_flight_number
+#: model:ir.model.fields,field_description:flight_number.field_flight_flight__number_id
+#: model_terms:ir.ui.view,arch_db:flight_number.view_flight_form_inherit_flight_number
+#: model_terms:ir.ui.view,arch_db:flight_number.view_flight_number_search
+#: model_terms:ir.ui.view,arch_db:flight_number.view_flight_number_tree
+#: model_terms:ir.ui.view,arch_db:flight_number.view_flight_tree_inherit_flight_number
+msgid "Flight Number"
+msgstr "Número de vuelo"
+
+#. module: flight_number
+#: model:ir.model,name:flight_number.model_flight_prefix
+msgid "Flight Number Prefix"
+msgstr "Prefijo del número de vuelo"
+
+#. module: flight_number
+#: model:ir.actions.act_window,name:flight_number.action_flight_number_list
+#: model:ir.ui.menu,name:flight_number.menu_flight_number
+msgid "Flight Numbers"
+msgstr "Números de vuelo"
+
+#. module: flight_number
+#: model:ir.actions.act_window,name:flight_number.action_flight_prefix_list
+#: model:ir.ui.menu,name:flight_number.menu_flight_prefix
+msgid "Flight Prefixes"
+msgstr "Prefijos de vuelo"
+
+#. module: flight_number
+#: model:ir.model.fields,field_description:flight_number.field_flight_number__id
+#: model:ir.model.fields,field_description:flight_number.field_flight_prefix__id
+msgid "ID"
+msgstr "ID"
+
+#. module: flight_number
+#: model:ir.model.fields,field_description:flight_number.field_flight_number__write_uid
+#: model:ir.model.fields,field_description:flight_number.field_flight_prefix__write_uid
+msgid "Last Updated by"
+msgstr "Última actualización por"
+
+#. module: flight_number
+#: model:ir.model.fields,field_description:flight_number.field_flight_number__write_date
+#: model:ir.model.fields,field_description:flight_number.field_flight_prefix__write_date
+msgid "Last Updated on"
+msgstr "Última actualización el"
+
+#. module: flight_number
+#: model:ir.model.fields,field_description:flight_number.field_flight_number__number
+msgid "Number"
+msgstr "Número"
+
+#. module: flight_number
+#: model:ir.model.fields,field_description:flight_number.field_flight_number__prefix_id
+#: model:ir.model.fields,field_description:flight_number.field_flight_prefix__name
+msgid "Prefix"
+msgstr "Prefijo"
